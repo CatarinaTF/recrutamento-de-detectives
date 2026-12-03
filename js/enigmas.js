@@ -1,47 +1,53 @@
 // Gerado por tools/gerar.mjs — não editar à mão.
 export default [
   {
-    "titulo": "O Caso do Relógio Parado",
+    "titulo": "Carta de despedida",
+    "texto": [
+      "Nesta prova vamos ver se sabes ler nas entrelinhas.",
+      "O meu lema é:"
+    ],
+    "palavras": 4,
     "variantes": [
       {
-        "salt": "zOmmLdGHpmQHPDnCakpYlw==",
-        "iv": "5x9qpOHFLTJWV1Cf",
-        "ct": "64yBCjXKuQpd1ewTNsuKMIRhve74EJr6gm6SJXBbTUH4fBroPBRsrZeOR5h3DNSk42PnnpvtqjMofOHpq3auStJXcZs1yL/Kh+KwhA/wsLRdF7fxrBD8Mfadh+mK0RxKZexDBcl601VRYINKkr+tFVzRUzGZL2b+gtptwxvn6ET43u50mO0WV3kkdp3SnA=="
-      },
-      {
-        "salt": "HFti/cAZnl9ryxqK17YEng==",
-        "iv": "sNX3Y8OTGkYS7OHv",
-        "ct": "8B2osrT6xH/G5uRmKcfZRRoUghEhf5GN3xiv0MUEUarwd5zBaJkycBfJ4t6HjvPthhdrALzdT0gJbjkYluU00ay4JXTo5yTQwJDxHqnEm6UfpTX/Qr/yRdpV9DURH2o06tsln/YijdDgVzzjAfe/6mPw0tTCobEidvcWoFaX/IDo6JqQmv5DDIlli95GTw=="
+        "salt": "1tfdkXugGMuiEwcWtFTZIA==",
+        "iv": "H1MAaTLfpqE1PTbV",
+        "ct": "NN/j0FduvSQXtilTusdN57RQSTKljq6bU64x+mA7tKkk+ykN+QALlMyKz0tUx0380KEVxrXLSxOw44CGJy234APvqs4N2BG7zyuVaktNBm6jqKl7TUeumOBV1AK9wNU6JGzXZViSbsD+vcasG8rBKePc3/EHvT3VCosibNLmKOs8YMYgwRHrFV0WJbzSYQ=="
       }
     ]
   },
   {
     "titulo": "A Carta Sem Remetente",
+    "texto": [],
+    "palavras": 0,
     "variantes": [
       {
-        "salt": "weypIfNrQggU8dwIia6MBA==",
-        "iv": "3dxYMYx4dkUq3noA",
-        "ct": "xiCTRxPeHMSfZwSpWeI6irk2t/gXmP2jUXkdhVhTOEzeUfYZVqetxiXzS7oACyiVLBH1ov3JddDXGxKoTBS/rtOw0sD0Qe+DIMj9OtKIP/UFMickkQ8in0ewZAxPLJAyE45CTD2S7X7PBC12RCwU1vTPywortZGtsEzJ"
+        "salt": "Khz21LPE09voZh2mx1jZqQ==",
+        "iv": "zcbVh0ub4x9RY0DK",
+        "ct": "s8qX/TOWcmEoJ/pDnpAd7Vx49qgblMbyoPH74GikOPSR4+EyCONTwNh91WqJL0dznHdgmNRAZE9LzHqhw0XZBmAyQQuehw+6GjPxaTGvoyIKMfB3XQkHI6xkiVqL/HrjaJw46IeJ0h+oRCdXJH93JsE/xqgjQR8Qq/PF"
       }
     ]
   },
   {
     "titulo": "As Pegadas no Jardim",
+    "texto": [],
+    "palavras": 0,
     "variantes": [
       {
-        "salt": "wsXv9F6QwaxVRgfSr/GtgA==",
-        "iv": "z+Mds4tUcB8PxcX3",
-        "ct": "ZADfaOg61A22BarqwCahHyTg0+jXYjBznJevYs4dGTio9VGD5lZ2O6MICSgqeHg21W5y++cvX+DY0ZRD4zYp4+RUJusw0NloIGPv12kaHR15YTN+FmB8ORnTl4HwtBWmns3Gs0wNwpM8b1tZDTjMOkyNIdil39KteCxEvSasBVE="
+        "salt": "2fRuNQ6JbDzuu9qx2vBNxA==",
+        "iv": "ACmQyZg0rPjXdViA",
+        "ct": "lgUee7c+0U+TqmhWCJEYC+Ipve3NBOeq1RCCH9GRuybAXYAdKppI2HOkr5AOPtpLF8Ryk8GxJDYOdLTS4Ju9kMMTOxczWkTQfs/VKrbKaDHb9NoajHm2LHcIv4Mtkw1kpCmj9P+byzCfNnONskV4e/M/YtGVk2cZ51sOhSx2/fo="
       }
     ]
   },
   {
     "titulo": "O Cofre do Inspetor",
+    "texto": [],
+    "palavras": 0,
     "variantes": [
       {
-        "salt": "Ya1DQ3XG45j06xFA0p3m9g==",
-        "iv": "dZZzfH9QO1AaZg6S",
-        "ct": "uOkenmVZV721BVn7tUrc9G2hNiXQKUBB5Gd65Xdgoyjpy0JQaxjn7AlJR5kmZCOpAcuGJtlP7X3cmYJczBI0uH53h6Ia7QWjPhEMdkX/V26/fJXobPxzW5eggfyuYUscMZZy+YMeuTEmBlwQIO7f7SOoYjKpVw=="
+        "salt": "246pEqUugof49PJ+ZQXULw==",
+        "iv": "UPrKOLlbfW20qomQ",
+        "ct": "jsXxXBAq6cdkMQTLetvkj3bq9J3pDkPJHLCVwltPJnMgRobOmqrHhtesDAQCtQTKH6IxvIu8F4Zd9+g1kIsfNhCckRvdrctATVolbUps4hI5lyb2K97Oh5xDjFUoJRhVFs8kV8rYQraqQd0DN1CySqX/VhG9aQ=="
       }
     ]
   }

@@ -48,16 +48,48 @@ function desenhar() {
       p.textContent = r.instrucoes;
       corpo.append(p);
     } else if (ativo) {
+      for (const linha of e.texto ?? []) {
+        const p = document.createElement('p');
+        p.className = 'enunciado';
+        p.textContent = linha;
+        corpo.append(p);
+      }
+      const n = e.palavras ?? 0;
+      const campos = n > 0
+        ? Array.from({ length: n }, (_, k) =>
+            `<input class="palavra" name="resposta" aria-label="Palavra ${k + 1}" required spellcheck="false" autocapitalize="off">`).join('')
+        : `<input id="resp-${i}" class="livre" name="resposta" required spellcheck="false" autocapitalize="off">`;
       corpo.insertAdjacentHTML('beforeend', `
         <form class="resposta" autocomplete="off">
-          <label for="resp-${i}">A tua resposta:</label>
+          ${n > 0 ? '' : `<label for="resp-${i}">A tua resposta:</label>`}
           <div class="linha">
-            <input id="resp-${i}" name="resposta" required spellcheck="false">
+            <div class="campos ${n > 0 ? 'campos-palavras' : ''}">${campos}</div>
             <button type="submit">Verificar</button>
           </div>
           <p class="mensagem" role="status" aria-live="polite"></p>
         </form>`);
-      corpo.querySelector('form').addEventListener('submit', (ev) => verificar(ev, i));
+      const form = corpo.querySelector('form');
+      form.addEventListener('submit', (ev) => verificar(ev, i));
+      // Um espaço (ou colar várias palavras) passa para a caixa seguinte
+      const palavras = [...form.querySelectorAll('.palavra')];
+      palavras.forEach((inp, k) => {
+        inp.addEventListener('input', () => {
+          if (!/\s/.test(inp.value) || !palavras[k + 1]) return;
+          const [primeira, ...resto] = inp.value.split(/\s+/);
+          inp.value = primeira;
+          const seguinte = palavras[k + 1];
+          seguinte.value = resto.join(' ') + seguinte.value;
+          seguinte.focus();
+          seguinte.setSelectionRange(seguinte.value.length, seguinte.value.length);
+          seguinte.dispatchEvent(new Event('input'));
+        });
+        inp.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Backspace' && !inp.value && palavras[k - 1]) {
+            ev.preventDefault();
+            palavras[k - 1].focus();
+          }
+        });
+      });
     } else {
       corpo.insertAdjacentHTML('beforeend',
         '<p class="selado-texto">Resolve primeiro o processo anterior.</p>');
@@ -79,7 +111,7 @@ async function verificar(ev, i) {
   const form = ev.currentTarget;
   const $msg = form.querySelector('.mensagem');
   const $botao = form.querySelector('button');
-  const valor = form.resposta.value;
+  const valor = [...form.querySelectorAll('input')].map((x) => x.value.trim()).join(' ');
   if (!valor.trim()) return;
 
   $botao.disabled = true;

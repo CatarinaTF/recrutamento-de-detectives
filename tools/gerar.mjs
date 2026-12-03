@@ -13,7 +13,8 @@ for (const [i, e] of enigmas.entries()) {
   const conteudo = { algarismo: String(e.algarismo), instrucoes: e.instrucoes };
   const variantes = [];
   for (const r of e.respostas) variantes.push(await cifrar(r, conteudo));
-  saida.push({ titulo: e.titulo ?? `Enigma ${i + 1}`, variantes });
+  const texto = Array.isArray(e.texto) ? e.texto : e.texto ? [e.texto] : [];
+  saida.push({ titulo: e.titulo ?? `Enigma ${i + 1}`, texto, palavras: e.palavras ?? 0, variantes });
 }
 
 await writeFile('js/enigmas.js',

@@ -258,10 +258,14 @@ h1::after {
   font-size: 1.05rem;
 }
 
+.enunciado { margin: 0 0 .6rem; font-size: 1.25rem; }
+.enunciado:last-of-type { margin-bottom: 1.1rem; }
+.campos { display: flex; gap: .6rem; flex: 1 1 260px; flex-wrap: wrap; }
+.campos .livre { flex: 1 1 220px; }
+.campos-palavras .palavra { flex: 1 1 110px; min-width: 0; text-align: center; }
 .resposta label { display: block; font-weight: 600; margin-bottom: .4rem; color: var(--azul); }
 .linha { display: flex; gap: .6rem; flex-wrap: wrap; }
 .resposta input {
-  flex: 1 1 220px;
   font-family: var(--fonte-maquina);
   font-size: 1.3rem;
   padding: .6rem .8rem;
