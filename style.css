@@ -299,6 +299,7 @@ h1::after {
 .campos .livre { flex: 1 1 220px; resize: none; line-height: 1.4; }
 .campos-palavras .palavra { flex: 1 1 110px; min-width: 0; text-align: center; }
 .campos-numeros { flex-basis: 100%; gap: .5rem; }
+.campos-palavras .num.dig { flex-basis: 2.8rem; }
 .campos-palavras .num { flex: 0 0 3.4rem; padding-left: .2rem; padding-right: .2rem; }
 .resposta label { display: block; font-weight: 600; margin-bottom: .4rem; color: var(--azul); }
 .linha { display: flex; gap: .6rem; flex-wrap: wrap; }

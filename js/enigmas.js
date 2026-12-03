@@ -9,12 +9,13 @@ export default [
     ],
     "palavras": 4,
     "numeros": false,
+    "digitos": false,
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "It2D0Zpxmg+FYpE7fLw1sw==",
-        "iv": "TcLJ9SOakM3BHZGt",
-        "ct": "fmIBqwnKezA2ZBnQZiSWzhulcGj+exupoA+H+S2XnGBNEPM4uEDXQmnfuXuYSZB1Gg3jqrD26zaT03cto/rWGqOO6dBYybPrt4Q8xAFoZaUWQHo="
+        "salt": "I6gQaN+wpVjD/peP62OrQQ==",
+        "iv": "EcRWqklMy2wxVvPx",
+        "ct": "TqpLNZy6gyU+qNdHXByVzoGa0VcE6AoEjM3e0Dxs896OlEJWgcXJDCYDB+0LaNReKR1YZhn5AcQYZ+MeNdJAsJkzBbEL14hXmm7ElLh9jp2C/O4="
       }
     ]
   },
@@ -25,17 +26,18 @@ export default [
     ],
     "palavras": 0,
     "numeros": false,
+    "digitos": false,
     "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "tTHzhFDgpfOEgHNwS7p3Cw==",
-        "iv": "dYg7j1tRIwqKDbxP",
-        "ct": "crE8+DJWBkjv5dCeaPlGerCPle2VVqMCQ3W+w3cujJpCztDqWpKV9c3zk0R1qWKQuQOvcuaZc8EhoUWVZOAjDDMz5j4blRtLcaSDkXGaIcAYZl8="
+        "salt": "LE3s7akIeBTLVTN6it5HoA==",
+        "iv": "EZeDq6QjQFJJZG+l",
+        "ct": "qF/BaKugWYMvpu/s/dw9VkdVUrDGnE4dVovhFeCUjHhvejuDIk1z8J2WIb//dCROmUzOxMc2s4xoRYQpdoXzWo2sLE8eMN6icW1eEq/iE2Y0yI0="
       },
       {
-        "salt": "8ZQdJlSb4muYjDGFBAWMAw==",
-        "iv": "Bm/0pLc4KoXat4o1",
-        "ct": "TK4CVwP1GsSVBdrslITT6/HW95EqBpLSO9FG1kvleTswfAQ5iAyBXeh/6revKXKLi2txBI4eNBDZhJECvuqOKXpTLOjme/lpPCXSsiqmwtt2dHI="
+        "salt": "JKo4vmAz0En7WCd5Z7eyZQ==",
+        "iv": "nLLOvo31neqtcIP7",
+        "ct": "NsPRPbVZG7KtNnPLEVUCevZnhEXEHdBlKuICGNEI6vevCwA/D/xg4fZMpC/o/lREoDOSqDBYM/Q4WdZDu+g9X0bkMtLqbH+tjWUKWaTBbftm6zw="
       }
     ]
   },
@@ -46,26 +48,31 @@ export default [
     ],
     "palavras": 9,
     "numeros": true,
+    "digitos": false,
     "pista": "A resposta está nas estrelas de maior brilho.",
     "variantes": [
       {
-        "salt": "qoIDixUaD37mBEWE3rcZ2A==",
-        "iv": "cEOxtVKDtv1RlSDg",
-        "ct": "NEUz4MXhf/v1dXFCA/7stxo7P+ulbSrWCeD/SbOrrzpb7E/NELwcd/+AKSlhu37aFB/kJmElXHwGu+LGL2tG9qYQGY5C8TYI/cgS2DEPVzgwpwI="
+        "salt": "QLldGMydS8e60LJpn97Eow==",
+        "iv": "JpZ3EFdkBuJZ2zOq",
+        "ct": "r5L05SPTU39+3bsikExdd8iq7KamSVmUmMcLEK0F0JSJ3X9EvF1GYhZ2DVqCvjCx4S2LM5c8/8dYfGKHPMOyxLd0nl0Dm34Nlq5wgZkpW/+YLNw="
       }
     ]
   },
   {
-    "titulo": "O Cofre do Inspetor",
-    "texto": [],
-    "palavras": 0,
-    "numeros": false,
-    "pista": "",
+    "titulo": "Nem sempre vemos o que queremos",
+    "texto": [
+      "Estás quase a acabar. Já tens os olhos cansados? Já estão a ficar vermelhos?",
+      "Olha para a folha e diz-me o código. Não precisas de te esforçar se tiveres a ajuda certa."
+    ],
+    "palavras": 8,
+    "numeros": true,
+    "digitos": true,
+    "pista": "Para veres melhor, tens de olhar através do vermelho.",
     "variantes": [
       {
-        "salt": "DmWXeq7yJOhM2Pl8YqLD5w==",
-        "iv": "EU3XRHz4xXQJ00D0",
-        "ct": "yIeq2LTXmndkfSChThYC0so22VFZvUURS6DTFXyjIJj2xuHCtIOWbKDCdyP88u5XRPDsFJ/d2BQCDJwijV9U699jB+uv+JgOy3TZ47yrFPRjcslYc++Gwno4eK8t9JfziEfaQpU1s0JYXNUBhxaRwZUDusDqWQ=="
+        "salt": "/ghk0v6MESu01m6Nq1atYQ==",
+        "iv": "/nLpF5HvR9R/3mjQ",
+        "ct": "eCPIiNoCMqKSwinI3vdeT4fK3zVtEtmTV7O/jIV7RIN/ww++Omq4mXFQIou3akd7vEVYyyq35u7lFRx/oox9uZq8dThK+eZL40yHL+Qg2judKy1KouHPX88EcH5+oZtmeuyLYUbLQKoJUBlKXoFs/4XjWoDiUQ=="
       }
     ]
   }

@@ -10,7 +10,7 @@ As respostas **não** ficam no site. Cada resposta é a chave que decifra o alga
 2. Preenche, para cada processo:
    - `titulo` e `texto` (o enunciado que aparece na página; pode ser uma lista de parágrafos);
    - `palavras`: número de caixas de resposta (0 = uma caixa livre para uma frase);
-   - `numeros`: `true` se as caixas são para números;
+   - `numeros`: `true` se as caixas são para números; `digitos`: `true` para um só algarismo por caixa;
    - `respostas` aceites (podes pôr várias variantes; maiúsculas, acentos e pontuação são ignorados);
    - `algarismo` e `instrucoes` (só aparecem depois da resposta certa).
 3. Gera os dados cifrados:

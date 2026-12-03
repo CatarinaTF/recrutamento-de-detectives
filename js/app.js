@@ -80,7 +80,7 @@ function desenhar() {
       const campos = n > 0
         ? Array.from({ length: n }, (_, k) =>
             e.numeros
-              ? `<input class="palavra num" name="resposta" aria-label="Número ${k + 1}" required inputmode="numeric" autocomplete="off">`
+              ? `<input class="palavra num ${e.digitos ? 'dig' : ''}" name="resposta" aria-label="${e.digitos ? 'Algarismo' : 'Número'} ${k + 1}" required inputmode="numeric" autocomplete="off">`
               : `<input class="palavra" name="resposta" aria-label="Palavra ${k + 1}" required spellcheck="false" autocapitalize="off">`).join('')
         : `<textarea id="resp-${i}" class="livre" name="resposta" rows="2" required spellcheck="false" autocapitalize="off"></textarea>`;
       corpo.insertAdjacentHTML('beforeend', `
@@ -104,7 +104,22 @@ function desenhar() {
       // Um espaço (ou colar várias palavras) passa para a caixa seguinte
       const palavras = [...form.querySelectorAll('.palavra')];
       palavras.forEach((inp, k) => {
-        inp.addEventListener('input', () => {
+        inp.addEventListener('input', (ev) => {
+          if (e.digitos) {
+            // Um algarismo por caixa: avança sozinho e reparte o que for colado
+            let d = inp.value.replace(/\D/g, '');
+            if (ev.inputType === 'insertText' && /^\d$/.test(ev.data ?? '')) d = ev.data;
+            inp.value = d.slice(0, 1);
+            const seguinte = palavras[k + 1];
+            if (!d || !seguinte) return;
+            if (d.length > 1) {
+              seguinte.value = d.slice(1);
+              seguinte.dispatchEvent(new Event('input'));
+            }
+            if (d.length === 1 || !seguinte.value) seguinte.focus();
+            if (d.length === 1) seguinte.select();
+            return;
+          }
           if (!/\s/.test(inp.value) || !palavras[k + 1]) return;
           const [primeira, ...resto] = inp.value.split(/\s+/);
           inp.value = primeira;
@@ -114,6 +129,7 @@ function desenhar() {
           seguinte.setSelectionRange(seguinte.value.length, seguinte.value.length);
           seguinte.dispatchEvent(new Event('input'));
         });
+        if (e.digitos) inp.addEventListener('focus', () => inp.select());
         inp.addEventListener('keydown', (ev) => {
           if (ev.key === 'Backspace' && !inp.value && palavras[k - 1]) {
             ev.preventDefault();
