@@ -351,19 +351,36 @@ h1::after {
   padding-top: 1.5rem;
   border-top: 1px solid rgba(55,55,102,.25);
 }
-.contagem .etiqueta { text-align: center; }
-.contagem-unidades { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap; }
+.contagem .etiqueta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1.25rem;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.4rem, 4.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: .12em;
+  color: var(--bordeaux);
+}
+.contagem .etiqueta::before, .contagem .etiqueta::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--dourado);
+  border-bottom: 1px solid var(--dourado);
+  height: 3px;
+}
+.contagem-unidades { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
 .contagem-unidades[hidden] { display: none; }
 .contagem-unidades div {
-  min-width: 4.6rem;
-  padding: .6rem .4rem .4rem;
+  min-width: 6.5rem;
+  padding: 1rem .6rem .6rem;
   background: var(--azul);
   border-radius: 4px;
   color: var(--creme);
-  box-shadow: inset 0 -3px 0 var(--dourado);
+  box-shadow: inset 0 -4px 0 var(--dourado), 0 8px 18px rgba(0,0,0,.25);
 }
-.contagem-unidades span { display: block; font-family: var(--fonte-maquina); font-size: 2rem; line-height: 1.1; }
-.contagem-unidades small { font-size: .85rem; color: var(--areia); }
+.contagem-unidades span { display: block; font-family: var(--fonte-maquina); font-size: clamp(2.4rem, 8vw, 3.4rem); line-height: 1.05; }
+.contagem-unidades small { font-size: 1rem; letter-spacing: .05em; color: var(--areia); }
 .contagem-fim p { margin: .4rem 0; font-size: 1.2rem; }
 .contagem-fim .ordem { font-weight: 600; color: var(--azul); }
 .contagem-fim .remate {
@@ -422,6 +439,10 @@ h1::after {
 
 @media (max-width: 560px) {
   body { font-size: 1.1rem; }
+  .contagem-unidades { gap: .4rem; flex-wrap: nowrap; }
+  .contagem-unidades div { flex: 1 1 0; min-width: 0; padding: .7rem .2rem .5rem; }
+  .contagem-unidades span { font-size: 2.2rem; }
+  .contagem-unidades small { font-size: .75rem; }
   .folha { padding: 1.75rem 1.4rem 1.5rem; }
   .processo { padding: 0; }
   .processo-cabecalho, .processo-corpo { padding-left: 1.25rem; padding-right: 1.25rem; }
