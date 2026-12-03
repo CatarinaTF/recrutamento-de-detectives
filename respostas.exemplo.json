@@ -1,0 +1,28 @@
+{
+  "enigmas": [
+    {
+      "titulo": "O Caso do Relógio Parado",
+      "respostas": ["teste um", "teste 1"],
+      "algarismo": "7",
+      "instrucoes": "Excelente trabalho, detective. O próximo envelope está escondido debaixo do vaso da entrada."
+    },
+    {
+      "titulo": "A Carta Sem Remetente",
+      "respostas": ["teste dois"],
+      "algarismo": "3",
+      "instrucoes": "Muito bem. Procura o enigma seguinte dentro do livro mais alto da estante."
+    },
+    {
+      "titulo": "As Pegadas no Jardim",
+      "respostas": ["teste tres"],
+      "algarismo": "9",
+      "instrucoes": "Estás quase lá. O último enigma está no bolso do casaco pendurado à porta."
+    },
+    {
+      "titulo": "O Cofre do Inspetor",
+      "respostas": ["teste quatro"],
+      "algarismo": "1",
+      "instrucoes": "Caso encerrado! Usa o código completo no cadeado da caixa de provas."
+    }
+  ]
+}

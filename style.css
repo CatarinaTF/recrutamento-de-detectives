@@ -1,7 +1,244 @@
+/* ===== Identidade da agência: troca aqui as cores e fontes ===== */
+:root {
+  --cor-fundo: #1b1a17;        /* noite */
+  --cor-papel: #efe4c8;        /* papel envelhecido */
+  --cor-papel-escuro: #d9c79e; /* papel pardo */
+  --cor-tinta: #221f1a;        /* texto */
+  --cor-marca: #8c1c13;        /* vermelho carimbo / cor institucional */
+  --cor-dourado: #b8955a;      /* detalhes */
+  --fonte-titulo: 'Playfair Display', Georgia, serif;
+  --fonte-maquina: 'Special Elite', 'Courier New', monospace;
+  --fonte-texto: 'Courier Prime', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
-  display: grid;
-  place-items: center;
+  color: var(--cor-tinta);
+  font-family: var(--fonte-texto);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  background:
+    radial-gradient(ellipse at top, rgba(255,255,255,.08), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(0,0,0,.6), transparent 70%),
+    var(--cor-fundo);
   min-height: 100vh;
+}
+
+main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+
+/* ---------- Cabeçalho ---------- */
+.cabecalho {
+  position: relative;
+  text-align: center;
+  color: var(--cor-papel);
+  padding: 3rem 1.25rem 2.5rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.marca { display: flex; align-items: center; justify-content: center; gap: .75rem; }
+.logo { height: 64px; width: auto; }
+.agencia {
+  font-family: var(--fonte-maquina);
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  font-size: .85rem;
+  color: var(--cor-dourado);
+}
+.sobretitulo {
+  font-family: var(--fonte-maquina);
+  font-size: .85rem;
+  opacity: .7;
+  margin: 1.5rem 0 .25rem;
+}
+h1 {
+  font-family: var(--fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  line-height: 1.05;
+  margin: 0;
+  text-shadow: 0 3px 0 rgba(0,0,0,.5);
+}
+h1::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 3px;
+  margin: 1.25rem auto 0;
+  background: var(--cor-dourado);
+}
+
+/* ---------- Carimbos ---------- */
+.carimbo {
+  display: inline-block;
+  font-family: var(--fonte-maquina);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  color: var(--cor-marca);
+  border: 3px solid var(--cor-marca);
+  border-radius: 4px;
+  padding: .2rem .7rem;
+  opacity: .85;
+  mix-blend-mode: multiply;
+}
+.carimbo-topo {
+  position: absolute;
+  top: 1.5rem; right: 1rem;
+  transform: rotate(12deg);
+  color: #d8473b; border-color: #d8473b;
+  mix-blend-mode: normal;
+}
+
+/* ---------- Folhas de dossier ---------- */
+.dossier {
+  position: relative;
+  background:
+    repeating-linear-gradient(transparent 0 31px, rgba(0,0,0,.05) 31px 32px),
+    var(--cor-papel);
+  border-radius: 3px;
+  padding: 2rem 2rem 1.75rem;
+  margin: 2rem 0;
+  box-shadow: 0 12px 30px rgba(0,0,0,.45), inset 0 0 60px rgba(120,90,40,.25);
+}
+.dossier h2, .dossier h3 { font-family: var(--fonte-titulo); margin-top: 0; }
+
+.apresentacao { transform: rotate(-.6deg); }
+.clip {
+  position: absolute;
+  top: -14px; left: 32px;
+  width: 22px; height: 56px;
+  border: 3px solid #9a9a9a;
+  border-radius: 12px;
+  border-bottom-color: transparent;
+}
+.assinatura { font-family: var(--fonte-maquina); text-align: right; margin-bottom: 0; }
+
+/* ---------- Código secreto ---------- */
+.codigo { text-align: center; color: var(--cor-papel); margin: 2.5rem 0; }
+.codigo h2 {
+  font-family: var(--fonte-maquina);
+  font-weight: normal;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  font-size: 1rem;
+  color: var(--cor-dourado);
+}
+.digitos { display: flex; justify-content: center; gap: .75rem; }
+.digito {
+  width: 3.5rem; height: 4.5rem;
+  display: grid; place-items: center;
+  font-family: var(--fonte-maquina);
+  font-size: 2.4rem;
+  background: #2a2823;
+  border: 2px solid #4a463d;
+  border-radius: 6px;
+  color: #6b665b;
+}
+.digito.revelado {
+  background: var(--cor-papel);
+  color: var(--cor-marca);
+  border-color: var(--cor-dourado);
+  animation: revelar .6s ease;
+}
+
+/* ---------- Processos (enigmas) ---------- */
+.processo { background-color: var(--cor-papel-escuro); }
+.processo .numero {
+  font-family: var(--fonte-maquina);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: .85rem;
+  margin: 0 0 .25rem;
+  color: var(--cor-marca);
+}
+.processo.selado { opacity: .55; filter: grayscale(.6); }
+.processo.selado h3 { font-style: italic; }
+.selado-texto { margin-bottom: 0; }
+
+.processo.resolvido { background: var(--cor-papel); }
+.carimbo-resolvido {
+  position: absolute;
+  top: 1.5rem; right: 1.5rem;
+  transform: rotate(-10deg);
+  font-size: 1.3rem;
+  animation: carimbar .35s ease-out;
+}
+.revelacao strong { font-size: 1.6rem; color: var(--cor-marca); }
+.instrucoes {
+  border-left: 4px solid var(--cor-marca);
+  padding: .5rem 1rem;
+  background: rgba(255,255,255,.4);
+  margin-bottom: 0;
+}
+
+.resposta label { display: block; font-weight: 700; margin-bottom: .4rem; }
+.linha { display: flex; gap: .5rem; flex-wrap: wrap; }
+.resposta input {
+  flex: 1 1 220px;
+  font: inherit;
+  font-family: var(--fonte-maquina);
+  font-size: 1.25rem;
+  padding: .6rem .8rem;
+  border: none;
+  border-bottom: 2px solid var(--cor-tinta);
+  background: rgba(255,255,255,.55);
+}
+.resposta input:focus { outline: 3px solid var(--cor-dourado); outline-offset: 2px; }
+.resposta button, .recomecar {
+  font-family: var(--fonte-maquina);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  padding: .6rem 1.4rem;
+  border: none;
+  border-radius: 3px;
+  background: var(--cor-marca);
+  color: var(--cor-papel);
+  cursor: pointer;
+}
+.resposta button:hover { filter: brightness(1.15); }
+.resposta button:disabled { opacity: .6; cursor: wait; }
+.mensagem { min-height: 1.6em; margin: .75rem 0 0; font-style: italic; }
+.mensagem.errada { color: var(--cor-marca); font-weight: 700; }
+
+.abanar { animation: abanar .4s; }
+
+/* ---------- Final ---------- */
+.final { text-align: center; transform: rotate(.5deg); }
+.carimbo-final { font-size: 1.4rem; transform: rotate(-6deg); margin-bottom: 1rem; }
+.codigo-final {
+  font-family: var(--fonte-maquina);
+  font-size: clamp(2.5rem, 10vw, 4rem);
+  letter-spacing: .25em;
+  color: var(--cor-marca);
+  margin: .5rem 0 0;
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  text-align: center;
+  color: var(--cor-papel);
+  opacity: .6;
+  font-size: .85rem;
+  padding: 0 1rem 2.5rem;
+}
+.recomecar { font-size: .75rem; padding: .35rem .8rem; background: transparent; border: 1px solid currentColor; color: inherit; }
+
+/* ---------- Animações ---------- */
+@keyframes revelar { from { transform: rotateX(90deg); } to { transform: none; } }
+@keyframes carimbar {
+  from { transform: rotate(-10deg) scale(2.2); opacity: 0; }
+  to   { transform: rotate(-10deg) scale(1); opacity: .85; }
+}
+@keyframes abanar {
+  0%,100% { translate: 0; } 20%,60% { translate: -8px; } 40%,80% { translate: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+@media (max-width: 520px) {
+  .dossier { padding: 1.5rem 1.25rem; }
+  .carimbo-topo { position: static; transform: rotate(-4deg); margin-top: 1rem; }
+  .carimbo-resolvido { position: static; display: inline-block; margin-bottom: .5rem; }
+  .digito { width: 3rem; height: 4rem; font-size: 2rem; }
 }
