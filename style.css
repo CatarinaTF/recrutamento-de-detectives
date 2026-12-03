@@ -131,14 +131,12 @@ h1::after {
 }
 
 .carimbo-aceite {
-  position: absolute;
-  top: 1.6rem; right: 1.75rem;
-  transform: rotate(8deg);
+  display: table;
+  margin: -.5rem 0 1.5rem auto;
+  transform: rotate(6deg);
   font-size: 1rem;
+  position: relative;
   z-index: 2;
-}
-@media (max-width: 560px) {
-  .carimbo-aceite { position: static; transform: rotate(-3deg); margin-bottom: 1rem; }
 }
 
 /* Instruções */
