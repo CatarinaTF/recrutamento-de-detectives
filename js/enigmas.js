@@ -11,22 +11,29 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "azEk/DN/jj1DK4755VztSw==",
-        "iv": "WPP0IJy0/b6KOPzs",
-        "ct": "rynvI/aCLI1GYq3BDykJHqkj1y9VsGp8MvE0CRwWdAp9V86+t9eS9vzpHQ5GvUcyRaL6tZtPELkKXFnVwfyGw2zf06EnguWGHgwwUMh/xe4YWgA="
+        "salt": "hI0ONA/IT7jI44fQG0qx4w==",
+        "iv": "ft35pvktq3wNyoaN",
+        "ct": "VQvPwC3tA1HdFkFStYXsIQrSbrzTkRi16kNtT10LwUd/sSNwJsHLyAlJT0ssaziPUok2x19vxCoqWINgJ6tlbbRBRV2AeYl5Q3YcZsUYzyJqnXE="
       }
     ]
   },
   {
-    "titulo": "A Carta Sem Remetente",
-    "texto": [],
+    "titulo": "Detetives adoram cifras",
+    "texto": [
+      "Às vezes só vemos uma confusão de letras, mas elas têm sempre o seu significado. Descobre o que querem dizer."
+    ],
     "palavras": 0,
     "pista": "",
     "variantes": [
       {
-        "salt": "QTRmJ2thBycbO2VlToaCvQ==",
-        "iv": "8LF0N7ZxWYz7OzCr",
-        "ct": "rnGxM+Hv50APNpZRBuiu9eaBApblNSVT2eScWG+MQqd6H9RnhpEgh5S4MG3eGry0xVg7NOTIhohQkd+idVeLg7qLXHeo8aRBlV0aBdAJKgiA6mkqIEbeTo/VD4L0rxFD2RM93QNTbMPoqI7CCe2DAxKFL832rNnAzWDk"
+        "salt": "vJTYfDBfT3C6lskFcD1nOw==",
+        "iv": "6/Oxm1iVU363LUeC",
+        "ct": "OegG1qnne8WDl+Bc9wEjrw5wNQORTvBKmG6q/vvAUOSz3Ogyrc0T3Fhglphfy/2eylLlj0Hx2Fy7p0r0tFjwVTjMiAtGgUid6Jspx6B8iFg8/CQ="
+      },
+      {
+        "salt": "NXo89IbVqXRdhJcS7w0iqg==",
+        "iv": "Ftspj5obOfELuTk6",
+        "ct": "uVuEyP4BLOb5fEbHOAhaUBBiP8gVMUOws4OQGaPcIStTjM7IfWOmSuVcLOPItvN74jItGvMrYbtPLam41UmxIYw0h/I7Ld+3cDFvxtJ5A/6xYzE="
       }
     ]
   },
@@ -37,9 +44,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "k9rhw+qD/e5R9Bp1TEwm/w==",
-        "iv": "6a5fokkabvRrBG+3",
-        "ct": "jpUmM0657tD24a4uIGQ9YVjzgtCqEG3A11vDL+jzZf4Mvt9ZkM0Hdq7fQodfiBaAOmU0JpnGF7iAumJMZFoY7QepyTyfZnrF+eaxmTfjuB09aeDWe+M+fAu8+Qg0rImJPvPw3oUi1Tv/JxkEPIuN22cOVPtaZS57G5hFDXX/s+o="
+        "salt": "VK0IfhBVzuv6XLYWlXEFhg==",
+        "iv": "Lk2r20i9tah2TZh4",
+        "ct": "Z8HUtPFGimCNy8QN9ULJc/SnTn1nZSQ3j9SzGpMo+gW1DNzynQhj8dzwrh76j7ggduTSpUCWhYsOhmNxiMLisiPqk21vzetcRLNzsBmzQVLz8kP3/1lFERVcGEsANNRRrcAEgtwrXa4CxwERt4QOHNJmtc0xWcMLJt5btZOMs2o="
       }
     ]
   },
@@ -50,9 +57,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "jUImhqM76YRG17CGKJ0Vgw==",
-        "iv": "FmoUqWKlimvuiA+R",
-        "ct": "aJwzWdQOw3pfYrdYm7Nk4W11RUqnefb3d14fVUkdnTln4L3gvxYpjh9wIf3BFeYbYPhOzcabcVybUJ/LsrZoB6GyvCxf4JO+/SbJaPS/O+NfugznScuIhEfyeHxDJKBeaEwGSO4oZMAR2j7Xb3dqR6Ut7lxLSw=="
+        "salt": "K50jrLXFtxZlefqxaJfc6g==",
+        "iv": "avTZ6TNHqvAnFxfi",
+        "ct": "h501qJTX1Lin10Zj/romnqI2lH/96gSFKLPUK9mVIUeTQLwe3A1wA0R3B2lskmJ9L5awbXqVCNGmHliOIY/UN9OjFAuSjNDrS6oflwsSJUMiML9RHruESuKX8t0FFv9HWHqL4CtTWeCz6bSgs68dNaQFNhMtow=="
       }
     ]
   }

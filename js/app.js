@@ -80,7 +80,7 @@ function desenhar() {
       const campos = n > 0
         ? Array.from({ length: n }, (_, k) =>
             `<input class="palavra" name="resposta" aria-label="Palavra ${k + 1}" required spellcheck="false" autocapitalize="off">`).join('')
-        : `<input id="resp-${i}" class="livre" name="resposta" required spellcheck="false" autocapitalize="off">`;
+        : `<textarea id="resp-${i}" class="livre" name="resposta" rows="2" required spellcheck="false" autocapitalize="off"></textarea>`;
       corpo.insertAdjacentHTML('beforeend', `
         <form class="resposta" autocomplete="off">
           ${n > 0 ? '' : `<label for="resp-${i}">A tua resposta:</label>`}
@@ -92,6 +92,13 @@ function desenhar() {
         </form>`);
       const form = corpo.querySelector('form');
       form.addEventListener('submit', (ev) => verificar(ev, i));
+      // Enter numa caixa de frase também verifica
+      form.querySelector('textarea')?.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' && !ev.shiftKey) {
+          ev.preventDefault();
+          form.requestSubmit();
+        }
+      });
       // Um espaço (ou colar várias palavras) passa para a caixa seguinte
       const palavras = [...form.querySelectorAll('.palavra')];
       palavras.forEach((inp, k) => {
@@ -133,7 +140,7 @@ async function verificar(ev, i) {
   const form = ev.currentTarget;
   const $msg = form.querySelector('.mensagem');
   const $botao = form.querySelector('button');
-  const valor = [...form.querySelectorAll('input')].map((x) => x.value.trim()).join(' ');
+  const valor = [...form.querySelectorAll('input, textarea')].map((x) => x.value.trim()).join(' ');
   if (!valor.trim()) return;
 
   $botao.disabled = true;
@@ -162,7 +169,7 @@ async function verificar(ev, i) {
   desenhar();
   const alvo = $final.hidden ? $processos.children[i] : $final;
   alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  $processos.children[i + 1]?.querySelector('input')?.focus({ preventScroll: true });
+  $processos.children[i + 1]?.querySelector('input, textarea')?.focus({ preventScroll: true });
 }
 
 document.getElementById('recomecar').addEventListener('click', () => {
