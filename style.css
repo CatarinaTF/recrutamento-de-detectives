@@ -130,6 +130,17 @@ h1::after {
   pointer-events: none;
 }
 
+.carimbo-aceite {
+  position: absolute;
+  top: 1.6rem; right: 1.75rem;
+  transform: rotate(8deg);
+  font-size: 1rem;
+  z-index: 2;
+}
+@media (max-width: 560px) {
+  .carimbo-aceite { position: static; transform: rotate(-3deg); margin-bottom: 1rem; }
+}
+
 /* Instruções */
 .instrucoes-gerais { background: var(--areia); padding: 1.75rem 2.25rem; transform: rotate(.4deg); }
 .instrucoes-gerais ol { margin: 0; padding-left: 1.4rem; }
