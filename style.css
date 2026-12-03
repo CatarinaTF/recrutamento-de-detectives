@@ -364,7 +364,19 @@ h1::after {
 }
 .contagem-unidades span { display: block; font-family: var(--fonte-maquina); font-size: 2rem; line-height: 1.1; }
 .contagem-unidades small { font-size: .85rem; color: var(--areia); }
-.contagem-fim { font-family: var(--fonte-titulo); font-size: 1.3rem; color: var(--bordeaux); margin: 0; }
+.contagem-fim p { margin: .4rem 0; font-size: 1.2rem; }
+.contagem-fim .ordem { font-weight: 600; color: var(--azul); }
+.contagem-fim .frase-secreta {
+  display: inline-block;
+  margin: .6rem 0;
+  padding: .6rem 1.2rem;
+  font-family: var(--fonte-maquina);
+  font-size: 1.5rem;
+  color: var(--bordeaux);
+  border: 3px double var(--bordeaux);
+  border-radius: 4px;
+  transform: rotate(-1.5deg);
+}
 
 /* ---------- Rodapé ---------- */
 .rodape {

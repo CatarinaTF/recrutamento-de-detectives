@@ -210,8 +210,23 @@ function contagem() {
   const falta = DATA_ULTIMA_MENSAGEM - Date.now();
   const fim = falta <= 0;
   document.querySelector('.contagem-unidades').hidden = fim;
-  document.getElementById('contagem-fim').hidden = !fim;
-  if (fim) return;
+  const $fim = document.getElementById('contagem-fim');
+  $fim.hidden = !fim;
+  document.getElementById('contagem-titulo').textContent = fim ? 'Última mensagem' : 'Última mensagem em:';
+  if (fim) {
+    if (!$fim.childElementCount) {
+      const linhas = resolvidos.find((r) => r?.mensagemFinal)?.mensagemFinal
+        ?? ['Chegou o dia da última mensagem!'];
+      for (const [k, linha] of [].concat(linhas).entries()) {
+        const p = document.createElement('p');
+        if (/^[“"«]/.test(linha)) p.className = 'frase-secreta';
+        else if (k === 0) p.className = 'ordem';
+        p.textContent = linha;
+        $fim.append(p);
+      }
+    }
+    return;
+  }
   const s = Math.floor(falta / 1000);
   const dois = (n) => String(n).padStart(2, '0');
   document.getElementById('cd-dias').textContent = Math.floor(s / 86400);

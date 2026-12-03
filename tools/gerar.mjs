@@ -11,6 +11,8 @@ const saida = [];
 for (const [i, e] of enigmas.entries()) {
   if (!e.respostas?.length) throw new Error(`Enigma ${i + 1} sem respostas`);
   const conteudo = { algarismo: String(e.algarismo), instrucoes: e.instrucoes };
+  // Mensagem do fim da contagem: vai cifrada, só existe depois de resolver
+  if (e.mensagemFinal) conteudo.mensagemFinal = e.mensagemFinal;
   const variantes = [];
   for (const r of e.respostas) variantes.push(await cifrar(r, conteudo));
   const texto = Array.isArray(e.texto) ? e.texto : e.texto ? [e.texto] : [];

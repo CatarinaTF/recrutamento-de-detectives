@@ -13,9 +13,9 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "I6gQaN+wpVjD/peP62OrQQ==",
-        "iv": "EcRWqklMy2wxVvPx",
-        "ct": "TqpLNZy6gyU+qNdHXByVzoGa0VcE6AoEjM3e0Dxs896OlEJWgcXJDCYDB+0LaNReKR1YZhn5AcQYZ+MeNdJAsJkzBbEL14hXmm7ElLh9jp2C/O4="
+        "salt": "cNfG46+nA4tv31iL30n39Q==",
+        "iv": "GwHXh6npzvvZYebv",
+        "ct": "g3G9FeC3v91mh/7MYBPNPQBPm9nB7HzpQhTm+Qgll1QhsoHZnrAMnOUwPCAykN6Xe6BNYbBt/7NedQvPV1ySURZRbMieF+TIo9OPWGXzJtc+nrs="
       }
     ]
   },
@@ -30,14 +30,14 @@ export default [
     "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "LE3s7akIeBTLVTN6it5HoA==",
-        "iv": "EZeDq6QjQFJJZG+l",
-        "ct": "qF/BaKugWYMvpu/s/dw9VkdVUrDGnE4dVovhFeCUjHhvejuDIk1z8J2WIb//dCROmUzOxMc2s4xoRYQpdoXzWo2sLE8eMN6icW1eEq/iE2Y0yI0="
+        "salt": "Jsqqe9uQwxpHhxfKhqPQDg==",
+        "iv": "LeaPkxL2X2L8I0yl",
+        "ct": "oEa/Fh+xeJdksm24lOm2ZnnhoH/pQBEmxFjBsC5ylD2mLn6MjJ0+RMzBYP+icG0rxsouNMb4FsrJij4/1zGkhzlCZiP8noXlMM45BeWychUPYJQ="
       },
       {
-        "salt": "JKo4vmAz0En7WCd5Z7eyZQ==",
-        "iv": "nLLOvo31neqtcIP7",
-        "ct": "NsPRPbVZG7KtNnPLEVUCevZnhEXEHdBlKuICGNEI6vevCwA/D/xg4fZMpC/o/lREoDOSqDBYM/Q4WdZDu+g9X0bkMtLqbH+tjWUKWaTBbftm6zw="
+        "salt": "acDIRltbFJqQfr0W30yySA==",
+        "iv": "L4aGKYLUxX07U2PB",
+        "ct": "+OlWm1XMPAvPIU/6E6DBlSN0zOVhwHVCxXrZMZBWo5YPs+ShRbJ4UkPwj0BzD95QnUWzQOFqlALXP7dKmYr9IKljkBLW1he5a6NeZQ3fnIk/KUU="
       }
     ]
   },
@@ -52,9 +52,9 @@ export default [
     "pista": "A resposta está nas estrelas de maior brilho.",
     "variantes": [
       {
-        "salt": "QLldGMydS8e60LJpn97Eow==",
-        "iv": "JpZ3EFdkBuJZ2zOq",
-        "ct": "r5L05SPTU39+3bsikExdd8iq7KamSVmUmMcLEK0F0JSJ3X9EvF1GYhZ2DVqCvjCx4S2LM5c8/8dYfGKHPMOyxLd0nl0Dm34Nlq5wgZkpW/+YLNw="
+        "salt": "kurcKDyOef/DnPUxZLjybg==",
+        "iv": "bc7yKokCRzVqm2rA",
+        "ct": "wBheuhnFcuMka/Tyw/Ok6VjEZjkg+irWVDaBEetGBAmLckfNqPsmxqUhGoe7nsI6yxO3XNwQ7TICr8jb/0r81vAnO0kZEZ734J+VEh+AuDHxOGI="
       }
     ]
   },
@@ -70,9 +70,9 @@ export default [
     "pista": "Para veres melhor, tens de olhar através do vermelho.",
     "variantes": [
       {
-        "salt": "/ghk0v6MESu01m6Nq1atYQ==",
-        "iv": "/nLpF5HvR9R/3mjQ",
-        "ct": "eCPIiNoCMqKSwinI3vdeT4fK3zVtEtmTV7O/jIV7RIN/ww++Omq4mXFQIou3akd7vEVYyyq35u7lFRx/oox9uZq8dThK+eZL40yHL+Qg2judKy1KouHPX88EcH5+oZtmeuyLYUbLQKoJUBlKXoFs/4XjWoDiUQ=="
+        "salt": "IgVhtB0vH4YS8Zv5v2lEAQ==",
+        "iv": "Qt6lQo8d/cmu34HL",
+        "ct": "v8d7X2nvcEqQk91edDaTcUocOGEPb3mmHUhDtnZbokgeDG6vfOeYwvCJwBN2x2qT3DqxYVgvvNberw2Usy3IHp3yzi+4CDfcYoRQ0YUxZ4fo2DYlx2wVhc7DRhAayNEOP8HRse/LFORnio4aVGA91xh6ywBtwg1BQSMqUunUFoO+N+ciQJhsiiTbRRnPi2sUdspeKTxconiAsf4m6ssFvw2B70FfdGnt6t7nWbgOQrUzEy48PyR33cR2aGgvUHLtxdjv/6fs9kyTMEetfYGcm9I9YO7au5PiNrRbV4bgEIaslJPyJUVJiN4VKMbb+tEs5sKmIGioS7gyhwS/BN5vJ5QWGqzyTWu+xuKEVaF1h8SiqZBwX/FJ"
       }
     ]
   }
