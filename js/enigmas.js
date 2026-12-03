@@ -4,15 +4,16 @@ export default [
     "titulo": "Carta de despedida",
     "texto": [
       "Nesta prova vamos ver se sabes ler nas entrelinhas.",
+      "Abre o envelope do processo n.º 1.",
       "O meu lema é:"
     ],
     "palavras": 4,
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "Ug51mTGswVvTULjHjkr1Hw==",
-        "iv": "pN2cPrUPk+2IXO97",
-        "ct": "efDIQPDahFc3IrwOCA/9L8wqNfXYbPiMA2+v8fNegj7wiX+phTpZaFIJNppSDdLbV/lui0ry8rOMW7yh342TPfiVbpxLsgFcilXLVFrE7FO7H64="
+        "salt": "azEk/DN/jj1DK4755VztSw==",
+        "iv": "WPP0IJy0/b6KOPzs",
+        "ct": "rynvI/aCLI1GYq3BDykJHqkj1y9VsGp8MvE0CRwWdAp9V86+t9eS9vzpHQ5GvUcyRaL6tZtPELkKXFnVwfyGw2zf06EnguWGHgwwUMh/xe4YWgA="
       }
     ]
   },
@@ -23,9 +24,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "yvK0iBOPFQL4AzzfCI4VcA==",
-        "iv": "wf1FJO2XNcs72nLr",
-        "ct": "TNp5syYZt9ij/oPYn+4Fw0bQqmZG2O+6R+B6drIARzXO/1L8hG7gwDDE3aKZbJp8ZK+5TQQ7babIiUfyHhNPbDaz3EFfe6petrY8Xn18SvaiwY4pDHYGy2BsIZMoIEKSpew6YjhaJdOnTXAjFJdkUuZ/zKq/I+STtBHP"
+        "salt": "QTRmJ2thBycbO2VlToaCvQ==",
+        "iv": "8LF0N7ZxWYz7OzCr",
+        "ct": "rnGxM+Hv50APNpZRBuiu9eaBApblNSVT2eScWG+MQqd6H9RnhpEgh5S4MG3eGry0xVg7NOTIhohQkd+idVeLg7qLXHeo8aRBlV0aBdAJKgiA6mkqIEbeTo/VD4L0rxFD2RM93QNTbMPoqI7CCe2DAxKFL832rNnAzWDk"
       }
     ]
   },
@@ -36,9 +37,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "LHew84LAPU4ZRmXmzI0rEA==",
-        "iv": "I06a++dYu2GEfqEv",
-        "ct": "TO/9xpYf1PDV3Z93mWbd3LYiIcjy2jKirpoSgNtDATE5ikeE1VA3WosGb58UB814peVYMG5wR4M1xjBqRjWUcli6u9GUlYZJrg0EVRkH7QwMcDDvD4GqIbrrzNWZMI/8HHM5XLbgOSq1okwCCIRq7iNZLgDHdxqdnpYJ9B/c/gI="
+        "salt": "k9rhw+qD/e5R9Bp1TEwm/w==",
+        "iv": "6a5fokkabvRrBG+3",
+        "ct": "jpUmM0657tD24a4uIGQ9YVjzgtCqEG3A11vDL+jzZf4Mvt9ZkM0Hdq7fQodfiBaAOmU0JpnGF7iAumJMZFoY7QepyTyfZnrF+eaxmTfjuB09aeDWe+M+fAu8+Qg0rImJPvPw3oUi1Tv/JxkEPIuN22cOVPtaZS57G5hFDXX/s+o="
       }
     ]
   },
@@ -49,9 +50,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "TgKVyPphGmddSI+huh475A==",
-        "iv": "rM2wd+yERyYb1ofI",
-        "ct": "py0NCNsjsMjS4JA85JdErXEyWTkJ/MGVTlTnNBhzdJM5ovpKBcwgQLHx/LSmQ0nDB86AlD1/BSwOfJYEFLL7u5bRkxgpL8RCy5i/m+CbIfmr7s/YJdx8xuYF9t2P/faWY0gTMw7suEFvGw/8TiU37BwnBfnyTQ=="
+        "salt": "jUImhqM76YRG17CGKJ0Vgw==",
+        "iv": "FmoUqWKlimvuiA+R",
+        "ct": "aJwzWdQOw3pfYrdYm7Nk4W11RUqnefb3d14fVUkdnTln4L3gvxYpjh9wIf3BFeYbYPhOzcabcVybUJ/LsrZoB6GyvCxf4JO+/SbJaPS/O+NfugznScuIhEfyeHxDJKBeaEwGSO4oZMAR2j7Xb3dqR6Ut7lxLSw=="
       }
     ]
   }
