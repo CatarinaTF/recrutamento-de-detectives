@@ -10,9 +10,9 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "sHrtudW+YABwhhmZ8/WE4g==",
-        "iv": "GYFZu6VFKfWBHBlJ",
-        "ct": "7leydbC5xwMXFb404byAhWmLkd2oDIggOrbDNTNSiqdPYibRYH1TOtSopDQvR7w+aWmh2De3JuXg9UcZDm6/tXOvlPSd0Rzky1M/Iz10eXWKwR/pDv7yUGWeyGtmwLhDXh3JETSuFxRUI+wNuGxqqDIfd5q3BC+XKlctF9gi5fvd4o5XDLou97mRT7VwWA=="
+        "salt": "tFn2JIbzjWA0OHZSj9eM9g==",
+        "iv": "J4Fi7x8L3CKBOU/m",
+        "ct": "O2ELXVkcw/ZMzrIUkabbrakQSKOPd0tIe90GO+Q98GQqAdxC/yBF0X4jyikedSISsigsHB+9rXpFRIjlcwBFOW22Wyd896AsKwUvzH9hzSi4aX+B0zZSo04Rhks0b5ktleqeeB8m3qJqgGV9QAOeLdE4TZaIKYfpDpbC3UDR6XF3dBQd4U2PuHooO+iA1g=="
       }
     ]
   },
@@ -23,9 +23,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "cmKxjeMYgecAIJS+brPCOQ==",
-        "iv": "GI9L8lbcSiI7qZIt",
-        "ct": "XMAzdktUkBb+DLpxK6x41mukRsidw2JIh6ynaIi72H/51HMq4HkE22emfY3S4hFzS6ldDiwrDJkuN60w07XeW3VDtBCy2ssQF8jxhq2RHyQfbSSz53bfJlVtV7bIQxqJCOjy8lXPHKiK1ZrTWY9CYLwr4dzARJyIbWPZ"
+        "salt": "a24iIrz3i5XJZ4T/XN+uAQ==",
+        "iv": "K/3ZXJysVZVfADMK",
+        "ct": "b2viWBVbJhkvdhjTDBgpZ9co5XqoREtxe/WSgIlQLBXe1NDfZjkeKj/0ZQ9aRe1lWjARMn6Lh38Clg8EAX+1XlDDA4FvQLkgn4o4LpGto07dxZQxBTsf+bC4josI1vsKhAr4cVx0HQyoZ63/2fafep9sU/GmJEzEDMex"
       }
     ]
   },
@@ -36,9 +36,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "w1H+CzvMr/gWBzYFRLs3pg==",
-        "iv": "RGfwV0QPmLgSiuq/",
-        "ct": "qAHUtvO16OhKMtIK7QbQXsXbymEYIJMFBrPPm/GexzQ7DvBC+odAADh1femCyYTnFuqFAh/NBX+qkOuW1xREHZTPTABMNsSAohmN0VQa8XigZ5Umgi2ZQ4Hr21YPzEV4WKLakItP2Lh/cF7EAldKpSifEkpCKWaYrRL181ZcDSg="
+        "salt": "DFc5k4JctLFT6uX7Oe7DCw==",
+        "iv": "oHJhkbBQW+4huGne",
+        "ct": "U7A11KdIhO3kykbl+vzjOmGBfaZQASZ1/FmNC6fo/GO42RLEQpRbQNYI7/6jdZlLUYBFINwPXMaYuIVAvcpDz5vy3MbfgR8G2FynIVVs/3AjRaDq2jq+aY8I4/1a9QdUGBm3t3nCcZzhs+xmo6bKRzAKT67BE9M4IYWMcUdwxwU="
       }
     ]
   },
@@ -49,9 +49,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "Lyz8fLBXYRWNqjyaE2Pjsw==",
-        "iv": "TH9qhPXEDVZKseWJ",
-        "ct": "WY7IU6JiZctcw17zqOx2NIepRxxSy7radXdO6LGfuhxSaMVhE5MyyR4sNKAuqDA3GWfkrW/+fmxTcwgLShN4+2dVZGo+tm9hdOlnY+m9ItNAqQIrRkMuq1EZayrpmaqsrwQz4EQOXB0yk1uV0vVse8J0QFa1tQ=="
+        "salt": "DfxqTpX/btDmBcFMvocciA==",
+        "iv": "ovx85bcHZoVRJHS6",
+        "ct": "qOpJZiX9KJlvXy8lTpLtgnNeFxu7oH5Ob3teegHq7ugBhlG6rn9yVujsfztY5qlNNVLweh+ta22DYGjAU8ZS6LDdc75ZCksGKvqM0Y6rbccSX0ds5D+X4fs6OAdIniopaSSSyiz2CP9tBUWiZtXzkGIDcLdzAA=="
       }
     ]
   }
