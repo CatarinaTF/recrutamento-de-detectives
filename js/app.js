@@ -2,6 +2,8 @@ import enigmas from './enigmas.js';
 import { decifrar } from './cifra.js';
 
 const CHAVE = 'recrutamento-detectives-progresso';
+// Contagem decrescente do ecrã final: meia-noite de 25 de dezembro (hora local)
+const DATA_ULTIMA_MENSAGEM = new Date(2026, 11, 25, 0, 0, 0);
 let resolvidos = JSON.parse(localStorage.getItem(CHAVE) || '[]');
 
 const $digitos = document.getElementById('digitos');
@@ -203,3 +205,19 @@ document.getElementById('recomecar').addEventListener('click', () => {
 });
 
 desenhar();
+
+function contagem() {
+  const falta = DATA_ULTIMA_MENSAGEM - Date.now();
+  const fim = falta <= 0;
+  document.querySelector('.contagem-unidades').hidden = fim;
+  document.getElementById('contagem-fim').hidden = !fim;
+  if (fim) return;
+  const s = Math.floor(falta / 1000);
+  const dois = (n) => String(n).padStart(2, '0');
+  document.getElementById('cd-dias').textContent = Math.floor(s / 86400);
+  document.getElementById('cd-horas').textContent = dois(Math.floor(s / 3600) % 24);
+  document.getElementById('cd-min').textContent = dois(Math.floor(s / 60) % 60);
+  document.getElementById('cd-seg').textContent = dois(s % 60);
+}
+contagem();
+setInterval(contagem, 1000);

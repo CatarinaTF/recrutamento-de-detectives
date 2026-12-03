@@ -346,6 +346,26 @@ h1::after {
   color: var(--bordeaux);
 }
 
+.contagem {
+  margin: 2rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(55,55,102,.25);
+}
+.contagem .etiqueta { text-align: center; }
+.contagem-unidades { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap; }
+.contagem-unidades[hidden] { display: none; }
+.contagem-unidades div {
+  min-width: 4.6rem;
+  padding: .6rem .4rem .4rem;
+  background: var(--azul);
+  border-radius: 4px;
+  color: var(--creme);
+  box-shadow: inset 0 -3px 0 var(--dourado);
+}
+.contagem-unidades span { display: block; font-family: var(--fonte-maquina); font-size: 2rem; line-height: 1.1; }
+.contagem-unidades small { font-size: .85rem; color: var(--areia); }
+.contagem-fim { font-family: var(--fonte-titulo); font-size: 1.3rem; color: var(--bordeaux); margin: 0; }
+
 /* ---------- Rodapé ---------- */
 .rodape {
   text-align: center;
