@@ -224,6 +224,41 @@ h1::after {
   font-size: .9rem;
   color: var(--dourado);
 }
+.processo-cabecalho { align-items: center; }
+.botao-pista {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .3rem .7rem;
+  font-family: var(--fonte-maquina);
+  font-size: .85rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--creme);
+  background: transparent;
+  border: 1px solid var(--dourado);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.botao-pista svg {
+  width: 1.1rem; height: 1.1rem;
+  fill: none;
+  stroke: var(--dourado);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+.botao-pista:hover, .botao-pista[aria-expanded="true"] { background: var(--dourado); color: var(--azul); }
+.botao-pista:hover svg, .botao-pista[aria-expanded="true"] svg { stroke: var(--azul); }
+.pista {
+  margin: 0;
+  padding: .9rem 2rem;
+  background: var(--areia);
+  border-bottom: 1px dashed rgba(55,55,102,.35);
+  font-family: var(--fonte-maquina);
+  font-size: 1.05rem;
+  color: var(--azul);
+}
+.pista::before { content: 'Pista: '; color: var(--bordeaux); }
 .processo-corpo { position: relative; padding: 1.5rem 2rem 1.75rem; }
 .processo h3 { margin: 0 0 1rem; color: var(--azul); font-size: 1.45rem; }
 

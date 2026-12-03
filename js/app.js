@@ -39,6 +39,28 @@ function desenhar() {
       </div>`;
     const corpo = art.querySelector('.processo-corpo');
 
+    if (ativo && e.pista) {
+      const cab = art.querySelector('.processo-cabecalho');
+      const id = `pista-${i}`;
+      cab.insertAdjacentHTML('beforeend', `
+        <button type="button" class="botao-pista" aria-expanded="false" aria-controls="${id}" title="Pedir uma pista">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+          <span>Pista</span>
+        </button>`);
+      const caixa = document.createElement('p');
+      caixa.className = 'pista';
+      caixa.id = id;
+      caixa.hidden = true;
+      caixa.textContent = e.pista;
+      corpo.before(caixa);
+      cab.querySelector('.botao-pista').addEventListener('click', (ev) => {
+        const b = ev.currentTarget;
+        const abrir = caixa.hidden;
+        caixa.hidden = !abrir;
+        b.setAttribute('aria-expanded', String(abrir));
+      });
+    }
+
     if (r) {
       corpo.insertAdjacentHTML('beforeend', `
         <span class="carimbo carimbo-resolvido">Resolvido</span>

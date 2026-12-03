@@ -7,11 +7,12 @@ export default [
       "O meu lema é:"
     ],
     "palavras": 4,
+    "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "1tfdkXugGMuiEwcWtFTZIA==",
-        "iv": "H1MAaTLfpqE1PTbV",
-        "ct": "NN/j0FduvSQXtilTusdN57RQSTKljq6bU64x+mA7tKkk+ykN+QALlMyKz0tUx0380KEVxrXLSxOw44CGJy234APvqs4N2BG7zyuVaktNBm6jqKl7TUeumOBV1AK9wNU6JGzXZViSbsD+vcasG8rBKePc3/EHvT3VCosibNLmKOs8YMYgwRHrFV0WJbzSYQ=="
+        "salt": "sHrtudW+YABwhhmZ8/WE4g==",
+        "iv": "GYFZu6VFKfWBHBlJ",
+        "ct": "7leydbC5xwMXFb404byAhWmLkd2oDIggOrbDNTNSiqdPYibRYH1TOtSopDQvR7w+aWmh2De3JuXg9UcZDm6/tXOvlPSd0Rzky1M/Iz10eXWKwR/pDv7yUGWeyGtmwLhDXh3JETSuFxRUI+wNuGxqqDIfd5q3BC+XKlctF9gi5fvd4o5XDLou97mRT7VwWA=="
       }
     ]
   },
@@ -19,11 +20,12 @@ export default [
     "titulo": "A Carta Sem Remetente",
     "texto": [],
     "palavras": 0,
+    "pista": "",
     "variantes": [
       {
-        "salt": "Khz21LPE09voZh2mx1jZqQ==",
-        "iv": "zcbVh0ub4x9RY0DK",
-        "ct": "s8qX/TOWcmEoJ/pDnpAd7Vx49qgblMbyoPH74GikOPSR4+EyCONTwNh91WqJL0dznHdgmNRAZE9LzHqhw0XZBmAyQQuehw+6GjPxaTGvoyIKMfB3XQkHI6xkiVqL/HrjaJw46IeJ0h+oRCdXJH93JsE/xqgjQR8Qq/PF"
+        "salt": "cmKxjeMYgecAIJS+brPCOQ==",
+        "iv": "GI9L8lbcSiI7qZIt",
+        "ct": "XMAzdktUkBb+DLpxK6x41mukRsidw2JIh6ynaIi72H/51HMq4HkE22emfY3S4hFzS6ldDiwrDJkuN60w07XeW3VDtBCy2ssQF8jxhq2RHyQfbSSz53bfJlVtV7bIQxqJCOjy8lXPHKiK1ZrTWY9CYLwr4dzARJyIbWPZ"
       }
     ]
   },
@@ -31,11 +33,12 @@ export default [
     "titulo": "As Pegadas no Jardim",
     "texto": [],
     "palavras": 0,
+    "pista": "",
     "variantes": [
       {
-        "salt": "2fRuNQ6JbDzuu9qx2vBNxA==",
-        "iv": "ACmQyZg0rPjXdViA",
-        "ct": "lgUee7c+0U+TqmhWCJEYC+Ipve3NBOeq1RCCH9GRuybAXYAdKppI2HOkr5AOPtpLF8Ryk8GxJDYOdLTS4Ju9kMMTOxczWkTQfs/VKrbKaDHb9NoajHm2LHcIv4Mtkw1kpCmj9P+byzCfNnONskV4e/M/YtGVk2cZ51sOhSx2/fo="
+        "salt": "w1H+CzvMr/gWBzYFRLs3pg==",
+        "iv": "RGfwV0QPmLgSiuq/",
+        "ct": "qAHUtvO16OhKMtIK7QbQXsXbymEYIJMFBrPPm/GexzQ7DvBC+odAADh1femCyYTnFuqFAh/NBX+qkOuW1xREHZTPTABMNsSAohmN0VQa8XigZ5Umgi2ZQ4Hr21YPzEV4WKLakItP2Lh/cF7EAldKpSifEkpCKWaYrRL181ZcDSg="
       }
     ]
   },
@@ -43,11 +46,12 @@ export default [
     "titulo": "O Cofre do Inspetor",
     "texto": [],
     "palavras": 0,
+    "pista": "",
     "variantes": [
       {
-        "salt": "246pEqUugof49PJ+ZQXULw==",
-        "iv": "UPrKOLlbfW20qomQ",
-        "ct": "jsXxXBAq6cdkMQTLetvkj3bq9J3pDkPJHLCVwltPJnMgRobOmqrHhtesDAQCtQTKH6IxvIu8F4Zd9+g1kIsfNhCckRvdrctATVolbUps4hI5lyb2K97Oh5xDjFUoJRhVFs8kV8rYQraqQd0DN1CySqX/VhG9aQ=="
+        "salt": "Lyz8fLBXYRWNqjyaE2Pjsw==",
+        "iv": "TH9qhPXEDVZKseWJ",
+        "ct": "WY7IU6JiZctcw17zqOx2NIepRxxSy7radXdO6LGfuhxSaMVhE5MyyR4sNKAuqDA3GWfkrW/+fmxTcwgLShN4+2dVZGo+tm9hdOlnY+m9ItNAqQIrRkMuq1EZayrpmaqsrwQz4EQOXB0yk1uV0vVse8J0QFa1tQ=="
       }
     ]
   }
