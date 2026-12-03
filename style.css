@@ -366,6 +366,14 @@ h1::after {
 .contagem-unidades small { font-size: .85rem; color: var(--areia); }
 .contagem-fim p { margin: .4rem 0; font-size: 1.2rem; }
 .contagem-fim .ordem { font-weight: 600; color: var(--azul); }
+.contagem-fim .remate {
+  margin-top: .8rem;
+  font-family: var(--fonte-titulo);
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--azul);
+}
 .contagem-fim .frase-secreta {
   display: inline-block;
   margin: .6rem 0;

@@ -217,10 +217,12 @@ function contagem() {
     if (!$fim.childElementCount) {
       const linhas = resolvidos.find((r) => r?.mensagemFinal)?.mensagemFinal
         ?? ['Chegou o dia da última mensagem!'];
-      for (const [k, linha] of [].concat(linhas).entries()) {
+      const lista = [].concat(linhas);
+      for (const [k, linha] of lista.entries()) {
         const p = document.createElement('p');
         if (/^[“"«]/.test(linha)) p.className = 'frase-secreta';
         else if (k === 0) p.className = 'ordem';
+        else if (k === lista.length - 1) p.className = 'remate';
         p.textContent = linha;
         $fim.append(p);
       }
