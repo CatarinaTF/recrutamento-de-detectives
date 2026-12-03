@@ -10,9 +10,9 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "tFn2JIbzjWA0OHZSj9eM9g==",
-        "iv": "J4Fi7x8L3CKBOU/m",
-        "ct": "O2ELXVkcw/ZMzrIUkabbrakQSKOPd0tIe90GO+Q98GQqAdxC/yBF0X4jyikedSISsigsHB+9rXpFRIjlcwBFOW22Wyd896AsKwUvzH9hzSi4aX+B0zZSo04Rhks0b5ktleqeeB8m3qJqgGV9QAOeLdE4TZaIKYfpDpbC3UDR6XF3dBQd4U2PuHooO+iA1g=="
+        "salt": "Ug51mTGswVvTULjHjkr1Hw==",
+        "iv": "pN2cPrUPk+2IXO97",
+        "ct": "efDIQPDahFc3IrwOCA/9L8wqNfXYbPiMA2+v8fNegj7wiX+phTpZaFIJNppSDdLbV/lui0ry8rOMW7yh342TPfiVbpxLsgFcilXLVFrE7FO7H64="
       }
     ]
   },
@@ -23,9 +23,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "a24iIrz3i5XJZ4T/XN+uAQ==",
-        "iv": "K/3ZXJysVZVfADMK",
-        "ct": "b2viWBVbJhkvdhjTDBgpZ9co5XqoREtxe/WSgIlQLBXe1NDfZjkeKj/0ZQ9aRe1lWjARMn6Lh38Clg8EAX+1XlDDA4FvQLkgn4o4LpGto07dxZQxBTsf+bC4josI1vsKhAr4cVx0HQyoZ63/2fafep9sU/GmJEzEDMex"
+        "salt": "yvK0iBOPFQL4AzzfCI4VcA==",
+        "iv": "wf1FJO2XNcs72nLr",
+        "ct": "TNp5syYZt9ij/oPYn+4Fw0bQqmZG2O+6R+B6drIARzXO/1L8hG7gwDDE3aKZbJp8ZK+5TQQ7babIiUfyHhNPbDaz3EFfe6petrY8Xn18SvaiwY4pDHYGy2BsIZMoIEKSpew6YjhaJdOnTXAjFJdkUuZ/zKq/I+STtBHP"
       }
     ]
   },
@@ -36,9 +36,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "DFc5k4JctLFT6uX7Oe7DCw==",
-        "iv": "oHJhkbBQW+4huGne",
-        "ct": "U7A11KdIhO3kykbl+vzjOmGBfaZQASZ1/FmNC6fo/GO42RLEQpRbQNYI7/6jdZlLUYBFINwPXMaYuIVAvcpDz5vy3MbfgR8G2FynIVVs/3AjRaDq2jq+aY8I4/1a9QdUGBm3t3nCcZzhs+xmo6bKRzAKT67BE9M4IYWMcUdwxwU="
+        "salt": "LHew84LAPU4ZRmXmzI0rEA==",
+        "iv": "I06a++dYu2GEfqEv",
+        "ct": "TO/9xpYf1PDV3Z93mWbd3LYiIcjy2jKirpoSgNtDATE5ikeE1VA3WosGb58UB814peVYMG5wR4M1xjBqRjWUcli6u9GUlYZJrg0EVRkH7QwMcDDvD4GqIbrrzNWZMI/8HHM5XLbgOSq1okwCCIRq7iNZLgDHdxqdnpYJ9B/c/gI="
       }
     ]
   },
@@ -49,9 +49,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "DfxqTpX/btDmBcFMvocciA==",
-        "iv": "ovx85bcHZoVRJHS6",
-        "ct": "qOpJZiX9KJlvXy8lTpLtgnNeFxu7oH5Ob3teegHq7ugBhlG6rn9yVujsfztY5qlNNVLweh+ta22DYGjAU8ZS6LDdc75ZCksGKvqM0Y6rbccSX0ds5D+X4fs6OAdIniopaSSSyiz2CP9tBUWiZtXzkGIDcLdzAA=="
+        "salt": "TgKVyPphGmddSI+huh475A==",
+        "iv": "rM2wd+yERyYb1ofI",
+        "ct": "py0NCNsjsMjS4JA85JdErXEyWTkJ/MGVTlTnNBhzdJM5ovpKBcwgQLHx/LSmQ0nDB86AlD1/BSwOfJYEFLL7u5bRkxgpL8RCy5i/m+CbIfmr7s/YJdx8xuYF9t2P/faWY0gTMw7suEFvGw/8TiU37BwnBfnyTQ=="
       }
     ]
   }
