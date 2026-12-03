@@ -1,4 +1,5 @@
 // Gerado por tools/gerar.mjs — não editar à mão.
+export const recuperacao = {"salt":"sQXaTwFfmAwMuDKHHLSFRA==","iv":"Gich7ON5CdQNmFjE","ct":"Kt0Wx8pNEz/pFxa2VxwmUqHBWrIDQdqFYit3U6dSDrqvO1C1fpZHK+O+zeIqoTf3LsypzHuemkymrKmMl2nzWEKI1ZHAy4pMqf0bdXaqIrCurxdXNunv/o3qubVfgX+6eoS1NY0QIEvtByp6F4BSzxy5bXdXaSrE4vY0lxUw9AiRfWdaUOyU7LFaKIbhndGD/fc1Y0zhsBX6PN4g0uPKujgk3Rj0Sb1brfeI1MDHQZS+regjQBJRtXvbWOH3SILkWEjwFml+IzOj8N68asXXiIP2skL8R+aSy8MWhPCVcF1RnMlbnn8qwwUieOFXacqnsVOdlI8yawTktbHvQGa5DiI7KNnILjsIfd//gw1BCcehu5E3TrATp2A1erB3SHT7k1ezhsSV294n76WUMhfSIs9xukKUSKdOpTCA9e2Zw4NOmOe1gfDOCBfDBwOKpTu4yRpjhp5CaVd8yaZgZlfAnIWImfbNxjddlsUV+I6EfuiB9J3Sneu0R5FGTpTLKn49U7RlwDUVw9Dyk6/ufsLHnEIUPXZq9Id7iJzPqmaiG5KYzMzcSYNuKSn6AOEebM9gdVnnaLxtdrrPrRPU4Iw/UzJcfDC08vGWAjy4QMc9mBHn5MhjO5m5q1P6KhS5jK/7gjgV/Oc="};
 export default [
   {
     "titulo": "Carta de despedida",
@@ -13,9 +14,9 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "cNfG46+nA4tv31iL30n39Q==",
-        "iv": "GwHXh6npzvvZYebv",
-        "ct": "g3G9FeC3v91mh/7MYBPNPQBPm9nB7HzpQhTm+Qgll1QhsoHZnrAMnOUwPCAykN6Xe6BNYbBt/7NedQvPV1ySURZRbMieF+TIo9OPWGXzJtc+nrs="
+        "salt": "D+QuP6R79jZy3cK7qJP2qA==",
+        "iv": "Z8dL+83gRoMSkXYz",
+        "ct": "W5ZQbuvu7BbP5Ig4Hm51iZsKQlvhSWR5XYLTywkDSjRvK69pd+kknb1kBTR0PQYBeQMEHNhj0CR4hSoFvRzsUOdJTAy5BTr+ph4X44oXfvz7xfM="
       }
     ]
   },
@@ -30,14 +31,14 @@ export default [
     "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "Jsqqe9uQwxpHhxfKhqPQDg==",
-        "iv": "LeaPkxL2X2L8I0yl",
-        "ct": "oEa/Fh+xeJdksm24lOm2ZnnhoH/pQBEmxFjBsC5ylD2mLn6MjJ0+RMzBYP+icG0rxsouNMb4FsrJij4/1zGkhzlCZiP8noXlMM45BeWychUPYJQ="
+        "salt": "awakBov3KhGn771f25/qlQ==",
+        "iv": "M9OA/3YRf/zNT8+7",
+        "ct": "cXLkhgBKV7fsVDHYrKJH35dF+CRBajBmXApb5ga20MlmqMy01pWsvgFPFCU/X/9KT+F0bcygeA117LMF/I2MESfGVI/o27kzekKnd+g8+DGjKBk="
       },
       {
-        "salt": "acDIRltbFJqQfr0W30yySA==",
-        "iv": "L4aGKYLUxX07U2PB",
-        "ct": "+OlWm1XMPAvPIU/6E6DBlSN0zOVhwHVCxXrZMZBWo5YPs+ShRbJ4UkPwj0BzD95QnUWzQOFqlALXP7dKmYr9IKljkBLW1he5a6NeZQ3fnIk/KUU="
+        "salt": "fZjFPy81KRWgD7UjZsaGxg==",
+        "iv": "Cpp0wa4kj7tZm+5x",
+        "ct": "9pwOBSpNjvOmsAzxdHZ1l3NmiUkfUiyMEGx5IGoH+kCr4tIoVcwGiYggFbkU2ZJTiorDV//oW/mSXJFNG/zxHq4ArmF8U219urtRofjK9o2fOh4="
       }
     ]
   },
@@ -52,9 +53,9 @@ export default [
     "pista": "A resposta está nas estrelas de maior brilho.",
     "variantes": [
       {
-        "salt": "kurcKDyOef/DnPUxZLjybg==",
-        "iv": "bc7yKokCRzVqm2rA",
-        "ct": "wBheuhnFcuMka/Tyw/Ok6VjEZjkg+irWVDaBEetGBAmLckfNqPsmxqUhGoe7nsI6yxO3XNwQ7TICr8jb/0r81vAnO0kZEZ734J+VEh+AuDHxOGI="
+        "salt": "NTWUQH1GZ1ydO3fLgCpy9A==",
+        "iv": "cbcAiCnTQbEEwCv9",
+        "ct": "i7grG9ZtbKpBxMh0ssoTR9cM+Qg533X5Tt3Qik8J4O8SCLcj7DXn4ZJ+V1Iqt0nSeKa4EXzMvBfigLrkuExQm5EwD/HNdy8+LCj9mKezjV/h/lU="
       }
     ]
   },
@@ -70,9 +71,9 @@ export default [
     "pista": "Para veres melhor, tens de olhar através do vermelho.",
     "variantes": [
       {
-        "salt": "IgVhtB0vH4YS8Zv5v2lEAQ==",
-        "iv": "Qt6lQo8d/cmu34HL",
-        "ct": "v8d7X2nvcEqQk91edDaTcUocOGEPb3mmHUhDtnZbokgeDG6vfOeYwvCJwBN2x2qT3DqxYVgvvNberw2Usy3IHp3yzi+4CDfcYoRQ0YUxZ4fo2DYlx2wVhc7DRhAayNEOP8HRse/LFORnio4aVGA91xh6ywBtwg1BQSMqUunUFoO+N+ciQJhsiiTbRRnPi2sUdspeKTxconiAsf4m6ssFvw2B70FfdGnt6t7nWbgOQrUzEy48PyR33cR2aGgvUHLtxdjv/6fs9kyTMEetfYGcm9I9YO7au5PiNrRbV4bgEIaslJPyJUVJiN4VKMbb+tEs5sKmIGioS7gyhwS/BN5vJ5QWGqzyTWu+xuKEVaF1h8SiqZBwX/FJ"
+        "salt": "Kd4bdgBz2kKllJzMg2++Cg==",
+        "iv": "7Z6yJkbWJMtCKGFu",
+        "ct": "KJuoS0mlopk9Mcn8QYq4WsKtJmEUrKJVQ8rdaTfdzaEs7siF3u0sq0SB0uKM264UyESNJkFPddpWRE1KNq2iFB6J5G6Uxf2NlTch8lRfHkJNCIu6kleGcofxh0FWCyAcRnObdnTmYhZlqiC4BYZOX6KO2+VmFuwmU3jh9YB3oVOG7/Y2HjBkPEE/UEwNK2w2fGtbx0seZBDL147+ik8BRLiIxvP/aTu7xAKcp0nLQhyH6iBnB6a10OEkUG6LkN+uLsDCXdGTNp60q4piz6ZBF5k4Dh8vJq6I6N2i4jMcnLSFIOxFhCgOL7Jf7FT20K3fXGmKS9oNWotSO/oWoTz3OWJK6Hcuydj8qZWqVIIUGsnfs0fHx59H"
       }
     ]
   }

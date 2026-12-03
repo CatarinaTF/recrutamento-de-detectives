@@ -202,6 +202,43 @@ h1::after {
 .cartao-corpo p { margin: 0; color: var(--azul); }
 .cartao-corpo em { color: #6b6455; font-size: 1rem; }
 
+/* ---------- Recuperar progresso ---------- */
+.recuperar {
+  max-width: 520px;
+  margin: -1.5rem auto 2.5rem;
+  color: var(--areia);
+  font-size: 1rem;
+  text-align: center;
+}
+.recuperar summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: rgba(201,163,113,.6);
+  text-underline-offset: 3px;
+}
+.recuperar[open] summary { margin-bottom: 1rem; }
+.recuperar form {
+  padding: 1.25rem 1.5rem;
+  background: var(--creme);
+  border-radius: 4px;
+  color: var(--preto);
+  text-align: left;
+}
+.recuperar label { display: block; font-weight: 600; margin-bottom: .4rem; color: var(--azul); }
+.recuperar .linha { display: flex; gap: .6rem; flex-wrap: wrap; }
+.recuperar input {
+  flex: 1 1 140px;
+  font-family: var(--fonte-maquina);
+  font-size: 1.5rem;
+  letter-spacing: .4em;
+  text-align: center;
+  padding: .5rem;
+  border: none;
+  border-bottom: 2px solid var(--azul);
+  background: #fbf4e8;
+}
+.recuperar input:focus { outline: 3px solid var(--dourado); outline-offset: 2px; }
+
 /* ---------- Processos (enigmas) ---------- */
 .processo {
   padding: 0;
@@ -314,7 +351,7 @@ h1::after {
   color: var(--preto);
 }
 .resposta input:focus, .resposta textarea:focus { outline: 3px solid var(--dourado); outline-offset: 2px; }
-.resposta button {
+.resposta button, .recuperar button {
   font-family: var(--fonte-titulo);
   font-size: 1rem;
   font-weight: 700;
@@ -327,8 +364,9 @@ h1::after {
   color: var(--creme);
   cursor: pointer;
 }
-.resposta button:hover { background: var(--bordeaux); }
+.resposta button:hover, .recuperar button:hover { background: var(--bordeaux); }
 .resposta button:disabled { opacity: .6; cursor: wait; }
+.recuperar .mensagem { margin-bottom: 0; }
 .mensagem { min-height: 1.6em; margin: .75rem 0 0; font-style: italic; color: var(--azul); }
 .mensagem.errada { color: var(--bordeaux); font-weight: 600; }
 

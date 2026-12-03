@@ -53,6 +53,18 @@
       </div>
     </section>
 
+    <details class="recuperar" id="recuperar" hidden>
+      <summary>Já completaste o teu cartão de agente noutro dia? Recupera o teu processo.</summary>
+      <form id="form-recuperar" autocomplete="off">
+        <label for="codigo-recuperar">Escreve o código secreto do teu cartão:</label>
+        <div class="linha">
+          <input id="codigo-recuperar" inputmode="numeric" required spellcheck="false" autocomplete="off">
+          <button type="submit">Recuperar</button>
+        </div>
+        <p class="mensagem" role="status" aria-live="polite"></p>
+      </form>
+    </details>
+
     <section id="processos" class="processos"></section>
 
     <section id="final" class="folha final" hidden>

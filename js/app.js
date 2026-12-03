@@ -1,4 +1,4 @@
-import enigmas from './enigmas.js';
+import enigmas, { recuperacao } from './enigmas.js';
 import { decifrar } from './cifra.js';
 
 const CHAVE = 'recrutamento-detectives-progresso';
@@ -148,6 +148,7 @@ function desenhar() {
 
   const completo = resolvidos.length === enigmas.length;
   $final.hidden = !completo;
+  document.getElementById('recuperar').hidden = completo;
   if (completo) {
     document.getElementById('codigo-final').textContent =
       resolvidos.map((r) => r.algarismo).join(' ');
@@ -194,6 +195,33 @@ async function verificar(ev, i) {
   alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
   $processos.children[i + 1]?.querySelector('input, textarea')?.focus({ preventScroll: true });
 }
+
+// Recuperar o progresso com o código do cartão (se o browser o tiver apagado)
+document.getElementById('form-recuperar').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const form = ev.currentTarget;
+  const $msg = form.querySelector('.mensagem');
+  const $botao = form.querySelector('button');
+  const codigo = form.querySelector('input').value.replace(/\D/g, '');
+  if (!codigo) return;
+  $botao.disabled = true;
+  $msg.className = 'mensagem';
+  $msg.textContent = 'A consultar o arquivo…';
+  const tudo = await decifrar(codigo, recuperacao);
+  $botao.disabled = false;
+  if (!tudo) {
+    $msg.className = 'mensagem errada';
+    $msg.textContent = 'Esse código não abre nenhum processo. Confirma o teu cartão.';
+    return;
+  }
+  resolvidos = tudo;
+  guardar();
+  desenhar();
+  $final.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+
+// Pede ao browser para não apagar o progresso (Chrome/Firefox; o Safari pode ignorar)
+navigator.storage?.persist?.().catch(() => {});
 
 document.getElementById('recomecar').addEventListener('click', () => {
   if (confirm('Apagar todo o progresso e recomeçar a prova?')) {
