@@ -1,4 +1,4 @@
-# Recrutamento de Detectives
+# Recrutamento de Detetives
 
 Página estática com 4 enigmas: cada resposta certa revela um algarismo do código final e as instruções para o enigma seguinte.
 
