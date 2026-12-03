@@ -11,9 +11,9 @@ export default [
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "hI0ONA/IT7jI44fQG0qx4w==",
-        "iv": "ft35pvktq3wNyoaN",
-        "ct": "VQvPwC3tA1HdFkFStYXsIQrSbrzTkRi16kNtT10LwUd/sSNwJsHLyAlJT0ssaziPUok2x19vxCoqWINgJ6tlbbRBRV2AeYl5Q3YcZsUYzyJqnXE="
+        "salt": "ZZS5he7kyCGzOwCAEge52A==",
+        "iv": "zAPkPozEfVwrnE+0",
+        "ct": "0OffzJsuran4xn1NrtoVpuFbqhKPDxI6WqDLDziZdumiR1w4PKJhJCn90Rsz2zhNLqJE6fPUrO8pL9BxqjbtwaLjjThBC9rpkpuAW+FpFP9r6no="
       }
     ]
   },
@@ -23,17 +23,17 @@ export default [
       "Às vezes só vemos uma confusão de letras, mas elas têm sempre o seu significado. Descobre o que querem dizer."
     ],
     "palavras": 0,
-    "pista": "",
+    "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "vJTYfDBfT3C6lskFcD1nOw==",
-        "iv": "6/Oxm1iVU363LUeC",
-        "ct": "OegG1qnne8WDl+Bc9wEjrw5wNQORTvBKmG6q/vvAUOSz3Ogyrc0T3Fhglphfy/2eylLlj0Hx2Fy7p0r0tFjwVTjMiAtGgUid6Jspx6B8iFg8/CQ="
+        "salt": "x8JiG7zz6i+FSlibTenGNQ==",
+        "iv": "OisH0FVQL+IR0RBU",
+        "ct": "DuKc6sqAxAQ2Kq5OLGC4K2lAy6tKj11nIoiOPzfgHE/iH2l0mWomsU1eAOI3itOEHf4+MGA766xOMWsTv6gRIMgbzW8lOPZL7iFA1rTQ/vYCT08="
       },
       {
-        "salt": "NXo89IbVqXRdhJcS7w0iqg==",
-        "iv": "Ftspj5obOfELuTk6",
-        "ct": "uVuEyP4BLOb5fEbHOAhaUBBiP8gVMUOws4OQGaPcIStTjM7IfWOmSuVcLOPItvN74jItGvMrYbtPLam41UmxIYw0h/I7Ld+3cDFvxtJ5A/6xYzE="
+        "salt": "7R6ghqDQqii7wMq0C9T9wA==",
+        "iv": "u4b8iNb6AGK164Lm",
+        "ct": "NvwOTK6P+I7jvoht5NVlybxmkXMyOiQj7z2P6/GuCAJY+D70ZGL+8svQbZy7fg6Mu4Hs9OrGDwc2N6WBSH8SsvleBgthUm7/A0gWDqdasexpTn8="
       }
     ]
   },
@@ -44,9 +44,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "VK0IfhBVzuv6XLYWlXEFhg==",
-        "iv": "Lk2r20i9tah2TZh4",
-        "ct": "Z8HUtPFGimCNy8QN9ULJc/SnTn1nZSQ3j9SzGpMo+gW1DNzynQhj8dzwrh76j7ggduTSpUCWhYsOhmNxiMLisiPqk21vzetcRLNzsBmzQVLz8kP3/1lFERVcGEsANNRRrcAEgtwrXa4CxwERt4QOHNJmtc0xWcMLJt5btZOMs2o="
+        "salt": "IOnqsgwyW0V9KUfh6N3jBQ==",
+        "iv": "oQszx4LMZ8u393D7",
+        "ct": "+NfgYwJXQM2Z1GO9s3OIDkTyOfc9l756o/TuHhazRsukY+rO4ZW5G0cR0PweBEvKoUgX5YpOiS8w0sgXctjWim5lQ4fdN6bZP42rVMdLxOnlpqawuu460iijE4Z81VtqLRslGWryrVa4tRKnBlYjYZEmFF4omC2xY8fg1DUXYUQ="
       }
     ]
   },
@@ -57,9 +57,9 @@ export default [
     "pista": "",
     "variantes": [
       {
-        "salt": "K50jrLXFtxZlefqxaJfc6g==",
-        "iv": "avTZ6TNHqvAnFxfi",
-        "ct": "h501qJTX1Lin10Zj/romnqI2lH/96gSFKLPUK9mVIUeTQLwe3A1wA0R3B2lskmJ9L5awbXqVCNGmHliOIY/UN9OjFAuSjNDrS6oflwsSJUMiML9RHruESuKX8t0FFv9HWHqL4CtTWeCz6bSgs68dNaQFNhMtow=="
+        "salt": "qvLJ15rxnmids0X1Xo8aQA==",
+        "iv": "hjCDhViy/udqyOb6",
+        "ct": "3PCV4Z5+xXrM0RlWD2peqHmO1Qg1WPmsOSsMi4eewLiFZvXV+p2BF4plLntvnQxFgXPQVNrhx3OEoYEgmveU5mFUWeL8vjiHv5x9wLI/oc+52d0fJTRjgFYwvZghl73WhwvWNeWAnb1RZU5NfVERXPDbyciwLQ=="
       }
     ]
   }
