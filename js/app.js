@@ -10,8 +10,8 @@ const $final = document.getElementById('final');
 
 const MSG_ERRADA = [
   'Hmm… essa pista não bate certo. Volta a examinar as provas.',
-  'Não é isso, detective. Lê o enigma outra vez com atenção.',
-  'Quase todos os grandes detectives falham à primeira. Tenta de novo!',
+  'Não é isso, detetive. Lê o enigma outra vez com atenção.',
+  'Quase todos os grandes detetives falham à primeira. Tenta de novo!',
 ];
 
 function guardar() {
@@ -29,21 +29,26 @@ function desenhar() {
     const r = resolvidos[i];
     const ativo = !r && i === resolvidos.length;
     const art = document.createElement('article');
-    art.className = `dossier processo ${r ? 'resolvido' : ativo ? 'ativo' : 'selado'}`;
+    art.className = `folha processo ${r ? 'resolvido' : ativo ? 'ativo' : 'selado'}`;
     art.innerHTML = `
-      <p class="numero">Processo n.º ${i + 1}</p>
-      <h3>${ativo || r ? e.titulo : 'Arquivo selado'}</h3>`;
+      <div class="processo-cabecalho">
+        <p class="numero">Processo n.º ${i + 1}</p>
+      </div>
+      <div class="processo-corpo">
+        <h3>${ativo || r ? e.titulo : 'Arquivo selado'}</h3>
+      </div>`;
+    const corpo = art.querySelector('.processo-corpo');
 
     if (r) {
-      art.insertAdjacentHTML('beforeend', `
+      corpo.insertAdjacentHTML('beforeend', `
         <span class="carimbo carimbo-resolvido">Resolvido</span>
         <p class="revelacao">Algarismo descoberto: <strong>${r.algarismo}</strong></p>`);
       const p = document.createElement('p');
       p.className = 'instrucoes';
       p.textContent = r.instrucoes;
-      art.append(p);
+      corpo.append(p);
     } else if (ativo) {
-      art.insertAdjacentHTML('beforeend', `
+      corpo.insertAdjacentHTML('beforeend', `
         <form class="resposta" autocomplete="off">
           <label for="resp-${i}">A tua resposta:</label>
           <div class="linha">
@@ -52,9 +57,9 @@ function desenhar() {
           </div>
           <p class="mensagem" role="status" aria-live="polite"></p>
         </form>`);
-      art.querySelector('form').addEventListener('submit', (ev) => verificar(ev, i));
+      corpo.querySelector('form').addEventListener('submit', (ev) => verificar(ev, i));
     } else {
-      art.insertAdjacentHTML('beforeend',
+      corpo.insertAdjacentHTML('beforeend',
         '<p class="selado-texto">Resolve primeiro o processo anterior.</p>');
     }
     $processos.append(art);

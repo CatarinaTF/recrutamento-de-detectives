@@ -18,5 +18,5 @@ As respostas **não** ficam no site. Cada resposta é a chave que decifra o alga
 
 ## Identidade visual
 
-- Logo: `assets/logo.png`
+- Logo: `assets/logo.svg`
 - Cores e fontes: variáveis no topo de `style.css`

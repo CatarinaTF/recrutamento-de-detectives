@@ -1,72 +1,76 @@
-/* ===== Identidade da agência: troca aqui as cores e fontes ===== */
+/* ===== Identidade da Associação de Detectives ===== */
 :root {
-  --cor-fundo: #1b1a17;        /* noite */
-  --cor-papel: #efe4c8;        /* papel envelhecido */
-  --cor-papel-escuro: #d9c79e; /* papel pardo */
-  --cor-tinta: #221f1a;        /* texto */
-  --cor-marca: #8c1c13;        /* vermelho carimbo / cor institucional */
-  --cor-dourado: #b8955a;      /* detalhes */
-  --fonte-titulo: 'Playfair Display', Georgia, serif;
-  --fonte-maquina: 'Special Elite', 'Courier New', monospace;
-  --fonte-texto: 'Courier Prime', 'Courier New', monospace;
+  --bordeaux: #7b1234;
+  --dourado: #c9a371;
+  --areia: #d6c2a3;
+  --creme: #f3e3cd;
+  --azul: #373766;
+  --preto: #211f1f;
+
+  --fonte-titulo: 'Gelasio', Georgia, serif;          /* títulos espaçados */
+  --fonte-texto: 'EB Garamond', Garamond, Georgia, serif;
+  --fonte-assinatura: 'Pinyon Script', cursive;
+  --fonte-maquina: 'Special Elite', 'Courier New', monospace; /* toque anos 40 */
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  color: var(--cor-tinta);
+  color: var(--preto);
   font-family: var(--fonte-texto);
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   line-height: 1.6;
   background:
-    radial-gradient(ellipse at top, rgba(255,255,255,.08), transparent 60%),
-    radial-gradient(ellipse at bottom, rgba(0,0,0,.6), transparent 70%),
-    var(--cor-fundo);
+    radial-gradient(ellipse 70% 45% at 25% 0%, rgba(255,255,255,.14), transparent 70%),
+    radial-gradient(ellipse 120% 80% at 50% 110%, rgba(0,0,0,.55), transparent 70%),
+    var(--azul);
+  background-attachment: fixed;
   min-height: 100vh;
 }
 
-main { max-width: 760px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+main { max-width: 780px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+
+h1, h2, h3 { font-family: var(--fonte-titulo); letter-spacing: .06em; font-weight: 700; }
 
 /* ---------- Cabeçalho ---------- */
 .cabecalho {
   position: relative;
-  text-align: center;
-  color: var(--cor-papel);
-  padding: 3rem 1.25rem 2.5rem;
-  max-width: 760px;
+  max-width: 780px;
   margin: 0 auto;
+  padding: 2.5rem 1.25rem 2rem;
+  text-align: center;
+  color: var(--creme);
 }
-.marca { display: flex; align-items: center; justify-content: center; gap: .75rem; }
-.logo { height: 64px; width: auto; }
-.agencia {
-  font-family: var(--fonte-maquina);
-  letter-spacing: .3em;
-  text-transform: uppercase;
-  font-size: .85rem;
-  color: var(--cor-dourado);
+.logo {
+  width: 180px;
+  padding: .9rem 1.1rem .5rem;
+  background: var(--creme);
+  border-radius: 50% / 42%;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
 }
 .sobretitulo {
+  margin: 1.5rem 0 .25rem;
   font-family: var(--fonte-maquina);
   font-size: .85rem;
-  opacity: .7;
-  margin: 1.5rem 0 .25rem;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--dourado);
 }
 h1 {
-  font-family: var(--fonte-titulo);
-  font-weight: 900;
-  font-size: clamp(2.2rem, 7vw, 4rem);
-  line-height: 1.05;
   margin: 0;
-  text-shadow: 0 3px 0 rgba(0,0,0,.5);
+  font-size: clamp(2.1rem, 6.5vw, 3.6rem);
+  line-height: 1.1;
 }
 h1::after {
   content: '';
   display: block;
-  width: 120px;
-  height: 3px;
-  margin: 1.25rem auto 0;
-  background: var(--cor-dourado);
+  width: 140px;
+  height: 0;
+  margin: 1.1rem auto 0;
+  border-top: 1px solid var(--dourado);
+  border-bottom: 1px solid var(--dourado);
+  padding-top: 3px;
 }
 
 /* ---------- Carimbos ---------- */
@@ -75,170 +79,263 @@ h1::after {
   font-family: var(--fonte-maquina);
   text-transform: uppercase;
   letter-spacing: .15em;
-  color: var(--cor-marca);
-  border: 3px solid var(--cor-marca);
+  color: var(--bordeaux);
+  border: 3px double var(--bordeaux);
   border-radius: 4px;
-  padding: .2rem .7rem;
-  opacity: .85;
-  mix-blend-mode: multiply;
+  padding: .15rem .7rem;
+  opacity: .9;
 }
 .carimbo-topo {
   position: absolute;
-  top: 1.5rem; right: 1rem;
+  top: 2rem; right: 1.25rem;
   transform: rotate(12deg);
-  color: #d8473b; border-color: #d8473b;
-  mix-blend-mode: normal;
+  color: #e0a0b4;
+  border-color: #e0a0b4;
+  font-size: .95rem;
 }
 
-/* ---------- Folhas de dossier ---------- */
-.dossier {
+/* ---------- Folhas de papel ---------- */
+.folha {
   position: relative;
-  background:
-    repeating-linear-gradient(transparent 0 31px, rgba(0,0,0,.05) 31px 32px),
-    var(--cor-papel);
-  border-radius: 3px;
-  padding: 2rem 2rem 1.75rem;
+  background: var(--creme);
+  border-radius: 4px;
+  padding: 2.5rem 2.75rem 2rem;
   margin: 2rem 0;
-  box-shadow: 0 12px 30px rgba(0,0,0,.45), inset 0 0 60px rgba(120,90,40,.25);
+  box-shadow: 0 14px 40px rgba(0,0,0,.4), inset 0 0 70px rgba(201,163,113,.25);
 }
-.dossier h2, .dossier h3 { font-family: var(--fonte-titulo); margin-top: 0; }
 
-.apresentacao { transform: rotate(-.6deg); }
-.clip {
-  position: absolute;
-  top: -14px; left: 32px;
-  width: 22px; height: 56px;
-  border: 3px solid #9a9a9a;
-  border-radius: 12px;
-  border-bottom-color: transparent;
-}
-.assinatura { font-family: var(--fonte-maquina); text-align: right; margin-bottom: 0; }
-
-/* ---------- Código secreto ---------- */
-.codigo { text-align: center; color: var(--cor-papel); margin: 2.5rem 0; }
-.codigo h2 {
-  font-family: var(--fonte-maquina);
-  font-weight: normal;
-  letter-spacing: .3em;
+/* Carta do Inspetor-Chefe */
+.carta { overflow: hidden; }
+.carta p { margin: 0 0 1em; position: relative; z-index: 1; }
+.saudacao {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  letter-spacing: .08em;
   text-transform: uppercase;
-  font-size: 1rem;
-  color: var(--cor-dourado);
+  font-size: .95rem;
 }
-.digitos { display: flex; justify-content: center; gap: .75rem; }
-.digito {
-  width: 3.5rem; height: 4.5rem;
-  display: grid; place-items: center;
-  font-family: var(--fonte-maquina);
-  font-size: 2.4rem;
-  background: #2a2823;
-  border: 2px solid #4a463d;
-  border-radius: 6px;
-  color: #6b665b;
+.assinatura {
+  font-family: var(--fonte-assinatura);
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--azul);
+  margin: .5rem 0 .25rem !important;
 }
-.digito.revelado {
-  background: var(--cor-papel);
-  color: var(--cor-marca);
-  border-color: var(--cor-dourado);
-  animation: revelar .6s ease;
+.remetente { font-size: 1rem; color: #4b4740; }
+.marca-agua {
+  position: absolute;
+  right: -20px; bottom: -10px;
+  width: 230px;
+  opacity: .12;
+  pointer-events: none;
 }
 
-/* ---------- Processos (enigmas) ---------- */
-.processo { background-color: var(--cor-papel-escuro); }
-.processo .numero {
+/* Instruções */
+.instrucoes-gerais { background: var(--areia); padding: 1.75rem 2.25rem; transform: rotate(.4deg); }
+.instrucoes-gerais ol { margin: 0; padding-left: 1.4rem; }
+.instrucoes-gerais li { margin: .3rem 0; }
+.etiqueta {
+  margin: 0 0 .5rem;
   font-family: var(--fonte-maquina);
   text-transform: uppercase;
   letter-spacing: .15em;
   font-size: .85rem;
-  margin: 0 0 .25rem;
-  color: var(--cor-marca);
+  color: var(--bordeaux);
 }
-.processo.selado { opacity: .55; filter: grayscale(.6); }
-.processo.selado h3 { font-style: italic; }
-.selado-texto { margin-bottom: 0; }
 
-.processo.resolvido { background: var(--cor-papel); }
+/* ---------- Cartão do agente (código) ---------- */
+.cartao {
+  max-width: 520px;
+  margin: 3rem auto;
+  background: var(--creme);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0,0,0,.45);
+  transform: rotate(-1deg);
+}
+.cartao-faixa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem 1.1rem;
+  background: var(--azul);
+  border-bottom: 3px solid var(--dourado);
+}
+.cartao-faixa h2 {
+  margin: 0;
+  color: var(--creme);
+  font-size: 1.15rem;
+  text-transform: uppercase;
+}
+.digitos { display: flex; gap: .45rem; }
+.digito {
+  width: 2.6rem; height: 3.2rem;
+  display: grid; place-items: center;
+  font-family: var(--fonte-maquina);
+  font-size: 1.9rem;
+  background: var(--areia);
+  color: rgba(55,55,102,.45);
+  border-radius: 3px;
+}
+.digito.revelado {
+  background: var(--creme);
+  color: var(--bordeaux);
+  animation: revelar .6s ease;
+}
+.cartao-corpo {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+}
+.cartao-logo { width: 110px; flex: none; }
+.cartao-corpo p { margin: 0; color: var(--azul); }
+.cartao-corpo em { color: #6b6455; font-size: 1rem; }
+
+/* ---------- Processos (enigmas) ---------- */
+.processo {
+  padding: 0;
+  overflow: hidden;
+}
+.processo-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: .7rem 2rem;
+  background: var(--azul);
+  color: var(--creme);
+}
+.processo .numero {
+  margin: 0;
+  font-family: var(--fonte-maquina);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  font-size: .9rem;
+  color: var(--dourado);
+}
+.processo-corpo { position: relative; padding: 1.5rem 2rem 1.75rem; }
+.processo h3 { margin: 0 0 1rem; color: var(--azul); font-size: 1.45rem; }
+
+.processo.selado { background: var(--areia); opacity: .75; }
+.processo.selado .processo-cabecalho { background: #5b5a78; }
+.processo.selado h3 { font-style: italic; color: #6b6455; }
+.selado-texto { margin: 0; }
+
+.processo.resolvido .processo-cabecalho { background: var(--bordeaux); }
 .carimbo-resolvido {
   position: absolute;
-  top: 1.5rem; right: 1.5rem;
+  top: 1.25rem; right: 1.5rem;
   transform: rotate(-10deg);
-  font-size: 1.3rem;
+  font-size: 1.2rem;
+  background: rgba(243,227,205,.7);
   animation: carimbar .35s ease-out;
 }
-.revelacao strong { font-size: 1.6rem; color: var(--cor-marca); }
+.revelacao { margin: 0 0 .75rem; }
+.revelacao strong {
+  font-family: var(--fonte-maquina);
+  font-size: 1.8rem;
+  color: var(--bordeaux);
+  vertical-align: middle;
+  margin-left: .25rem;
+}
 .instrucoes {
-  border-left: 4px solid var(--cor-marca);
-  padding: .5rem 1rem;
-  background: rgba(255,255,255,.4);
-  margin-bottom: 0;
+  margin: 0;
+  padding: .8rem 1.1rem;
+  border-left: 4px solid var(--dourado);
+  background: rgba(214,194,163,.45);
+  font-family: var(--fonte-maquina);
+  font-size: 1.05rem;
 }
 
-.resposta label { display: block; font-weight: 700; margin-bottom: .4rem; }
-.linha { display: flex; gap: .5rem; flex-wrap: wrap; }
+.resposta label { display: block; font-weight: 600; margin-bottom: .4rem; color: var(--azul); }
+.linha { display: flex; gap: .6rem; flex-wrap: wrap; }
 .resposta input {
   flex: 1 1 220px;
-  font: inherit;
   font-family: var(--fonte-maquina);
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   padding: .6rem .8rem;
   border: none;
-  border-bottom: 2px solid var(--cor-tinta);
-  background: rgba(255,255,255,.55);
+  border-bottom: 2px solid var(--azul);
+  border-radius: 3px 3px 0 0;
+  background: #fbf4e8;
+  color: var(--preto);
 }
-.resposta input:focus { outline: 3px solid var(--cor-dourado); outline-offset: 2px; }
-.resposta button, .recomecar {
-  font-family: var(--fonte-maquina);
-  font-size: 1.1rem;
+.resposta input:focus { outline: 3px solid var(--dourado); outline-offset: 2px; }
+.resposta button {
+  font-family: var(--fonte-titulo);
+  font-size: 1rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: .1em;
-  padding: .6rem 1.4rem;
+  letter-spacing: .12em;
+  padding: .6rem 1.5rem;
   border: none;
   border-radius: 3px;
-  background: var(--cor-marca);
-  color: var(--cor-papel);
+  background: var(--azul);
+  color: var(--creme);
   cursor: pointer;
 }
-.resposta button:hover { filter: brightness(1.15); }
+.resposta button:hover { background: var(--bordeaux); }
 .resposta button:disabled { opacity: .6; cursor: wait; }
-.mensagem { min-height: 1.6em; margin: .75rem 0 0; font-style: italic; }
-.mensagem.errada { color: var(--cor-marca); font-weight: 700; }
+.mensagem { min-height: 1.6em; margin: .75rem 0 0; font-style: italic; color: var(--azul); }
+.mensagem.errada { color: var(--bordeaux); font-weight: 600; }
 
 .abanar { animation: abanar .4s; }
 
 /* ---------- Final ---------- */
-.final { text-align: center; transform: rotate(.5deg); }
+.final { text-align: center; }
+.final h2 { color: var(--azul); }
 .carimbo-final { font-size: 1.4rem; transform: rotate(-6deg); margin-bottom: 1rem; }
 .codigo-final {
+  margin: .5rem 0 0;
   font-family: var(--fonte-maquina);
   font-size: clamp(2.5rem, 10vw, 4rem);
   letter-spacing: .25em;
-  color: var(--cor-marca);
-  margin: .5rem 0 0;
+  color: var(--bordeaux);
 }
 
 /* ---------- Rodapé ---------- */
 .rodape {
   text-align: center;
-  color: var(--cor-papel);
-  opacity: .6;
-  font-size: .85rem;
+  color: var(--areia);
+  font-size: .95rem;
   padding: 0 1rem 2.5rem;
 }
-.recomecar { font-size: .75rem; padding: .35rem .8rem; background: transparent; border: 1px solid currentColor; color: inherit; }
+.rodape p { margin: .2rem 0; opacity: .75; }
+.recomecar {
+  margin-top: 1rem;
+  font-family: var(--fonte-maquina);
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: .35rem .8rem;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  color: inherit;
+  opacity: .6;
+  cursor: pointer;
+}
 
 /* ---------- Animações ---------- */
 @keyframes revelar { from { transform: rotateX(90deg); } to { transform: none; } }
 @keyframes carimbar {
   from { transform: rotate(-10deg) scale(2.2); opacity: 0; }
-  to   { transform: rotate(-10deg) scale(1); opacity: .85; }
+  to   { transform: rotate(-10deg) scale(1); opacity: .9; }
 }
 @keyframes abanar {
   0%,100% { translate: 0; } 20%,60% { translate: -8px; } 40%,80% { translate: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 
-@media (max-width: 520px) {
-  .dossier { padding: 1.5rem 1.25rem; }
+@media (max-width: 560px) {
+  body { font-size: 1.1rem; }
+  .folha { padding: 1.75rem 1.4rem 1.5rem; }
+  .processo { padding: 0; }
+  .processo-cabecalho, .processo-corpo { padding-left: 1.25rem; padding-right: 1.25rem; }
   .carimbo-topo { position: static; transform: rotate(-4deg); margin-top: 1rem; }
-  .carimbo-resolvido { position: static; display: inline-block; margin-bottom: .5rem; }
-  .digito { width: 3rem; height: 4rem; font-size: 2rem; }
+  .carimbo-resolvido { position: static; display: inline-block; margin-bottom: .75rem; }
+  .cartao-faixa { flex-direction: column; }
+  .cartao-logo { width: 70px; }
 }

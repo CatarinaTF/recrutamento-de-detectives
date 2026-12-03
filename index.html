@@ -4,50 +4,74 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Recrutamento de Detectives</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@500;700&family=Pinyon+Script&family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="cabecalho">
-    <div class="marca">
-      <!-- Logo da agência: coloca o ficheiro em assets/logo.png -->
-      <img src="assets/logo.png" alt="" class="logo" onerror="this.hidden=true">
-      <span class="agencia">Agência de Detectives</span>
-    </div>
-    <p class="sobretitulo">Departamento de Recrutamento · Processo n.º 1947</p>
+    <img src="assets/logo.svg" alt="Associação de Detectives — Cuidar e Respeitar, desde 1882" class="logo">
+    <p class="sobretitulo">Departamento de Investigações Especiais</p>
     <h1>Recrutamento de Detectives</h1>
     <span class="carimbo carimbo-topo">Confidencial</span>
   </header>
 
   <main>
-    <section class="dossier apresentacao">
-      <span class="clip" aria-hidden="true"></span>
-      <h2>Caro(a) candidato(a),</h2>
-      <p>A Agência anda à procura de novos detectives — gente atenta, paciente e com faro para os pormenores que escapam a toda a gente.</p>
-      <p>Foste escolhido(a) para a prova de admissão. Vais receber <strong>quatro enigmas em papel</strong>, um de cada vez. Quando descobrires a solução, escreve-a no processo correspondente abaixo.</p>
-      <p>Cada resposta certa revela <strong>um algarismo do código secreto</strong> e as instruções para encontrares o enigma seguinte. Junta os quatro algarismos e o caso fica resolvido.</p>
-      <p class="assinatura">— O Inspetor-Chefe</p>
-    </section>
+    <article class="folha carta">
+      <p class="saudacao">A quem possa interessar,</p>
+      <p>Durante mais de quarenta anos dediquei a minha vida à investigação dos casos mais misteriosos. Já encontrei tesouros desaparecidos, desvendei mensagens secretas, descobri mentirosos entre pessoas aparentemente honestas e resolvi enigmas que muitos consideravam impossíveis.</p>
+      <p>Mas chegou finalmente o momento de pendurar o meu chapéu, arrumar a minha lupa e abandonar o meu escritório.</p>
+      <p><strong>Antes de partir, tenho uma última missão: encontrar alguém digno de ocupar o meu lugar.</strong></p>
+      <p>Não procuro alguém que seja apenas inteligente, que saiba fazer contas de cabeça ou que tenha uma memória extraordinária. Um verdadeiro detetive precisa de muito mais do que isso.</p>
+      <p>Ao longo da minha carreira, aprendi que os melhores investigadores são aqueles que conseguem observar os pequenos detalhes que escapam a toda a gente. Uma pegada na lama, uma janela entreaberta ou um relógio parado podem ser suficientes para mudar o rumo de uma investigação.</p>
+      <p>Também aprendi que não basta encontrar pistas. É preciso raciocinar com calma, juntar as peças e perceber o que cada uma nos tenta dizer. Por vezes, a resposta mais simples esconde-se atrás de um problema aparentemente complicado.</p>
+      <p>Naturalmente, nenhum detetive chega longe sem coragem e persistência. É preciso investigar mesmo quando todos os caminhos parecem errados, fazer as perguntas certas e nunca aceitar a primeira explicação sem antes a questionar.</p>
+      <p>Durante todos estes anos, reuni alguns dos meus melhores ensinamentos. Guardei-os cuidadosamente longe de olhares curiosos. Se conseguires o código que os protege, serão teus! Este desafio foi a forma que encontrei para garantir que os meus ensinamentos chegam às mãos corretas.</p>
+      <p>Acredito que um verdadeiro investigador nunca deve desistir antes de descobrir a verdade. E é precisamente essa qualidade que espero encontrar no meu sucessor.</p>
+      <p>Aceitas o desafio?</p>
+      <p>O futuro do departamento está nas tuas mãos.</p>
+      <p>Com os melhores cumprimentos,</p>
+      <p class="assinatura" aria-hidden="true">Inspetor-Chefe</p>
+      <p class="remetente">O Inspetor-Chefe<br>Departamento de Investigações Especiais da Associação de Detectives</p>
+      <img src="assets/logo.svg" alt="" class="marca-agua">
+    </article>
 
-    <section class="codigo" aria-labelledby="titulo-codigo">
-      <h2 id="titulo-codigo">Código secreto</h2>
-      <div class="digitos" id="digitos"></div>
+    <aside class="folha instrucoes-gerais">
+      <p class="etiqueta">Instruções para o candidato</p>
+      <ol>
+        <li>Vais receber <strong>quatro enigmas em papel</strong>, um de cada vez.</li>
+        <li>Quando descobrires a solução, escreve-a no processo correspondente, mais abaixo.</li>
+        <li>Cada resposta certa revela <strong>um algarismo do código secreto</strong> e onde encontrar o enigma seguinte.</li>
+        <li>Com os quatro algarismos, o teu cartão de agente fica completo.</li>
+      </ol>
+    </aside>
+
+    <section class="cartao" aria-labelledby="titulo-cartao">
+      <div class="cartao-faixa">
+        <h2 id="titulo-cartao">Agente Secreto</h2>
+        <div class="digitos" id="digitos" aria-label="Código secreto"></div>
+      </div>
+      <div class="cartao-corpo">
+        <img src="assets/logo.svg" alt="" class="cartao-logo">
+        <p>Código secreto do candidato.<br><em>Resolve os enigmas para completar o cartão.</em></p>
+      </div>
     </section>
 
     <section id="processos" class="processos"></section>
 
-    <section id="final" class="dossier final" hidden>
+    <section id="final" class="folha final" hidden>
       <span class="carimbo carimbo-final">Caso encerrado</span>
-      <h2>Bem-vindo(a) à Agência, detective!</h2>
-      <p>Resolveste os quatro enigmas. O teu código secreto é:</p>
+      <h2>Bem-vindo(a) ao Departamento, detetive!</h2>
+      <p>Resolveste os quatro enigmas. O código que protege os ensinamentos do Inspetor-Chefe é:</p>
       <p class="codigo-final" id="codigo-final"></p>
     </section>
   </main>
 
   <footer class="rodape">
-    <p>Este documento é confidencial. Não o mostres a suspeitos.</p>
+    <p>Associação de Detectives · Cuidar e Respeitar · desde 1882</p>
+    <p>Documento confidencial. Não o mostres a suspeitos.</p>
     <button type="button" id="recomecar" class="recomecar">Recomeçar a prova</button>
   </footer>
 

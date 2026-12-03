@@ -4,14 +4,14 @@ export default [
     "titulo": "O Caso do Relógio Parado",
     "variantes": [
       {
-        "salt": "z3eoAI4qnm/zKgzeMPADWg==",
-        "iv": "X+G2lV/H+8h7+rkW",
-        "ct": "La0azr/0z3pba0vEdV4VGBVkajGMPFAflW5Tnp8WPxXRckDRFXvWhw2P2AEq2dK3EukwnzoepwvZrKumKuZqvhwuDFdarMOw2fVaZsxFPvUtFtlP3jCSFXv8ZbQlJAOjibck7BiI6hpJUyQcGeSIsEO8TisKYa93yaGLkPlP+kxJKLwRbGqdGI2U4Jlf4ro="
+        "salt": "zOmmLdGHpmQHPDnCakpYlw==",
+        "iv": "5x9qpOHFLTJWV1Cf",
+        "ct": "64yBCjXKuQpd1ewTNsuKMIRhve74EJr6gm6SJXBbTUH4fBroPBRsrZeOR5h3DNSk42PnnpvtqjMofOHpq3auStJXcZs1yL/Kh+KwhA/wsLRdF7fxrBD8Mfadh+mK0RxKZexDBcl601VRYINKkr+tFVzRUzGZL2b+gtptwxvn6ET43u50mO0WV3kkdp3SnA=="
       },
       {
-        "salt": "nGHCc8SqB11o9NwOFH4m8A==",
-        "iv": "wx/cBuKJX5SWcBKn",
-        "ct": "K1QIvgheHvM3boyYsJyuYJwXJesynZ2eS0s3pakUuzhk19yNImlz9zctnM+W0wOoW2ByY2TKkKW3ycJJFOKor5xNDoFoE+KdoeqgMzb3d5FCWimhzuV6bnup1PqXPpMR3+9UKXm1/5ZlJotDZ9MjsxOsSa5UdZNig2MXijkqhru/fEbwxTdzZsRSrUfZ/Bk="
+        "salt": "HFti/cAZnl9ryxqK17YEng==",
+        "iv": "sNX3Y8OTGkYS7OHv",
+        "ct": "8B2osrT6xH/G5uRmKcfZRRoUghEhf5GN3xiv0MUEUarwd5zBaJkycBfJ4t6HjvPthhdrALzdT0gJbjkYluU00ay4JXTo5yTQwJDxHqnEm6UfpTX/Qr/yRdpV9DURH2o06tsln/YijdDgVzzjAfe/6mPw0tTCobEidvcWoFaX/IDo6JqQmv5DDIlli95GTw=="
       }
     ]
   },
@@ -19,9 +19,9 @@ export default [
     "titulo": "A Carta Sem Remetente",
     "variantes": [
       {
-        "salt": "ZryJlXujxqfZ92P9r64wFA==",
-        "iv": "4SzkEmFYCdtnjCgN",
-        "ct": "aHr+SpnrUt1iY8Xj342fVYVTXbKJSjRUAWEpT4eFXShiEYo4dqU1BQNqJLu3vUlB6DhvrX8nRF1NBUiFBqtts9SB/PSnR7HsockaF7ygilgEJoWwArf/vdhbGDoQ/DUYxUsS27YLCCDsgymKzGArBpinjDqveirOlegJ"
+        "salt": "weypIfNrQggU8dwIia6MBA==",
+        "iv": "3dxYMYx4dkUq3noA",
+        "ct": "xiCTRxPeHMSfZwSpWeI6irk2t/gXmP2jUXkdhVhTOEzeUfYZVqetxiXzS7oACyiVLBH1ov3JddDXGxKoTBS/rtOw0sD0Qe+DIMj9OtKIP/UFMickkQ8in0ewZAxPLJAyE45CTD2S7X7PBC12RCwU1vTPywortZGtsEzJ"
       }
     ]
   },
@@ -29,9 +29,9 @@ export default [
     "titulo": "As Pegadas no Jardim",
     "variantes": [
       {
-        "salt": "I/iBeFPWPNRkSm8GIGf5Ew==",
-        "iv": "tda7StUus3+DDewh",
-        "ct": "GaILdDpaRKvQHMMR6VXrBBDvjcNKSR2kHf7uRJOxWdLXXO442WnsAaA5WRVGw+tDPu98Pq3FwPmnhgFizsH0JQhyw84yi7+J7WfLopvpTYj64Pe1QCUIrQE4i5Bo+bb/edCn+DpwngyZUMU+RaQjzl2N64KQOMLI0Eh/oAbCpGc="
+        "salt": "wsXv9F6QwaxVRgfSr/GtgA==",
+        "iv": "z+Mds4tUcB8PxcX3",
+        "ct": "ZADfaOg61A22BarqwCahHyTg0+jXYjBznJevYs4dGTio9VGD5lZ2O6MICSgqeHg21W5y++cvX+DY0ZRD4zYp4+RUJusw0NloIGPv12kaHR15YTN+FmB8ORnTl4HwtBWmns3Gs0wNwpM8b1tZDTjMOkyNIdil39KteCxEvSasBVE="
       }
     ]
   },
@@ -39,9 +39,9 @@ export default [
     "titulo": "O Cofre do Inspetor",
     "variantes": [
       {
-        "salt": "2CoL5Vixg8o/QAnjzwnJZA==",
-        "iv": "jTPUEpPcYunbGZmd",
-        "ct": "j2N+9P9qSL7H3HAVOrFdy128Oa6BIJxl6Gg5rG6VHJ5r4ZYzUfir5kIXSZM7e4M21v59+a/M5eyy4JFWZZ5xyytdZvFP18nRgULMvKfxhJXfQRRkR+b14IWu+P/pIzTral1DnatGx5ehLJWOEAyLk5cYayte0w=="
+        "salt": "Ya1DQ3XG45j06xFA0p3m9g==",
+        "iv": "dZZzfH9QO1AaZg6S",
+        "ct": "uOkenmVZV721BVn7tUrc9G2hNiXQKUBB5Gd65Xdgoyjpy0JQaxjn7AlJR5kmZCOpAcuGJtlP7X3cmYJczBI0uH53h6Ia7QWjPhEMdkX/V26/fJXobPxzW5eggfyuYUscMZZy+YMeuTEmBlwQIO7f7SOoYjKpVw=="
       }
     ]
   }
