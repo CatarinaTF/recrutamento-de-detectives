@@ -79,13 +79,15 @@ function desenhar() {
       const n = e.palavras ?? 0;
       const campos = n > 0
         ? Array.from({ length: n }, (_, k) =>
-            `<input class="palavra" name="resposta" aria-label="Palavra ${k + 1}" required spellcheck="false" autocapitalize="off">`).join('')
+            e.numeros
+              ? `<input class="palavra num" name="resposta" aria-label="Número ${k + 1}" required inputmode="numeric" autocomplete="off">`
+              : `<input class="palavra" name="resposta" aria-label="Palavra ${k + 1}" required spellcheck="false" autocapitalize="off">`).join('')
         : `<textarea id="resp-${i}" class="livre" name="resposta" rows="2" required spellcheck="false" autocapitalize="off"></textarea>`;
       corpo.insertAdjacentHTML('beforeend', `
         <form class="resposta" autocomplete="off">
           ${n > 0 ? '' : `<label for="resp-${i}">A tua resposta:</label>`}
           <div class="linha">
-            <div class="campos ${n > 0 ? 'campos-palavras' : ''}">${campos}</div>
+            <div class="campos ${n > 0 ? 'campos-palavras' : ''} ${e.numeros ? 'campos-numeros' : ''}">${campos}</div>
             <button type="submit">Verificar</button>
           </div>
           <p class="mensagem" role="status" aria-live="polite"></p>
@@ -140,7 +142,10 @@ async function verificar(ev, i) {
   const form = ev.currentTarget;
   const $msg = form.querySelector('.mensagem');
   const $botao = form.querySelector('button');
-  const valor = [...form.querySelectorAll('input, textarea')].map((x) => x.value.trim()).join(' ');
+  const valor = [...form.querySelectorAll('input, textarea')]
+    .map((x) => x.value.trim())
+    .map((v) => (enigmas[i].numeros ? v.replace(/^0+(?=\d)/, '') : v))
+    .join(' ');
   if (!valor.trim()) return;
 
   $botao.disabled = true;

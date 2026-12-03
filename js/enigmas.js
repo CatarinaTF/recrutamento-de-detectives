@@ -8,12 +8,13 @@ export default [
       "O meu lema é:"
     ],
     "palavras": 4,
+    "numeros": false,
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "ZZS5he7kyCGzOwCAEge52A==",
-        "iv": "zAPkPozEfVwrnE+0",
-        "ct": "0OffzJsuran4xn1NrtoVpuFbqhKPDxI6WqDLDziZdumiR1w4PKJhJCn90Rsz2zhNLqJE6fPUrO8pL9BxqjbtwaLjjThBC9rpkpuAW+FpFP9r6no="
+        "salt": "It2D0Zpxmg+FYpE7fLw1sw==",
+        "iv": "TcLJ9SOakM3BHZGt",
+        "ct": "fmIBqwnKezA2ZBnQZiSWzhulcGj+exupoA+H+S2XnGBNEPM4uEDXQmnfuXuYSZB1Gg3jqrD26zaT03cto/rWGqOO6dBYybPrt4Q8xAFoZaUWQHo="
       }
     ]
   },
@@ -23,30 +24,34 @@ export default [
       "Às vezes só vemos uma confusão de letras, mas elas têm sempre o seu significado. Descobre o que querem dizer."
     ],
     "palavras": 0,
+    "numeros": false,
     "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "x8JiG7zz6i+FSlibTenGNQ==",
-        "iv": "OisH0FVQL+IR0RBU",
-        "ct": "DuKc6sqAxAQ2Kq5OLGC4K2lAy6tKj11nIoiOPzfgHE/iH2l0mWomsU1eAOI3itOEHf4+MGA766xOMWsTv6gRIMgbzW8lOPZL7iFA1rTQ/vYCT08="
+        "salt": "tTHzhFDgpfOEgHNwS7p3Cw==",
+        "iv": "dYg7j1tRIwqKDbxP",
+        "ct": "crE8+DJWBkjv5dCeaPlGerCPle2VVqMCQ3W+w3cujJpCztDqWpKV9c3zk0R1qWKQuQOvcuaZc8EhoUWVZOAjDDMz5j4blRtLcaSDkXGaIcAYZl8="
       },
       {
-        "salt": "7R6ghqDQqii7wMq0C9T9wA==",
-        "iv": "u4b8iNb6AGK164Lm",
-        "ct": "NvwOTK6P+I7jvoht5NVlybxmkXMyOiQj7z2P6/GuCAJY+D70ZGL+8svQbZy7fg6Mu4Hs9OrGDwc2N6WBSH8SsvleBgthUm7/A0gWDqdasexpTn8="
+        "salt": "8ZQdJlSb4muYjDGFBAWMAw==",
+        "iv": "Bm/0pLc4KoXat4o1",
+        "ct": "TK4CVwP1GsSVBdrslITT6/HW95EqBpLSO9FG1kvleTswfAQ5iAyBXeh/6revKXKLi2txBI4eNBDZhJECvuqOKXpTLOjme/lpPCXSsiqmwtt2dHI="
       }
     ]
   },
   {
-    "titulo": "As Pegadas no Jardim",
-    "texto": [],
-    "palavras": 0,
-    "pista": "",
+    "titulo": "As estrelas iluminam o caminho",
+    "texto": [
+      "No céu encontramos as respostas. Descobre o código."
+    ],
+    "palavras": 9,
+    "numeros": true,
+    "pista": "A resposta está nas estrelas de maior brilho.",
     "variantes": [
       {
-        "salt": "IOnqsgwyW0V9KUfh6N3jBQ==",
-        "iv": "oQszx4LMZ8u393D7",
-        "ct": "+NfgYwJXQM2Z1GO9s3OIDkTyOfc9l756o/TuHhazRsukY+rO4ZW5G0cR0PweBEvKoUgX5YpOiS8w0sgXctjWim5lQ4fdN6bZP42rVMdLxOnlpqawuu460iijE4Z81VtqLRslGWryrVa4tRKnBlYjYZEmFF4omC2xY8fg1DUXYUQ="
+        "salt": "qoIDixUaD37mBEWE3rcZ2A==",
+        "iv": "cEOxtVKDtv1RlSDg",
+        "ct": "NEUz4MXhf/v1dXFCA/7stxo7P+ulbSrWCeD/SbOrrzpb7E/NELwcd/+AKSlhu37aFB/kJmElXHwGu+LGL2tG9qYQGY5C8TYI/cgS2DEPVzgwpwI="
       }
     ]
   },
@@ -54,12 +59,13 @@ export default [
     "titulo": "O Cofre do Inspetor",
     "texto": [],
     "palavras": 0,
+    "numeros": false,
     "pista": "",
     "variantes": [
       {
-        "salt": "qvLJ15rxnmids0X1Xo8aQA==",
-        "iv": "hjCDhViy/udqyOb6",
-        "ct": "3PCV4Z5+xXrM0RlWD2peqHmO1Qg1WPmsOSsMi4eewLiFZvXV+p2BF4plLntvnQxFgXPQVNrhx3OEoYEgmveU5mFUWeL8vjiHv5x9wLI/oc+52d0fJTRjgFYwvZghl73WhwvWNeWAnb1RZU5NfVERXPDbyciwLQ=="
+        "salt": "DmWXeq7yJOhM2Pl8YqLD5w==",
+        "iv": "EU3XRHz4xXQJ00D0",
+        "ct": "yIeq2LTXmndkfSChThYC0so22VFZvUURS6DTFXyjIJj2xuHCtIOWbKDCdyP88u5XRPDsFJ/d2BQCDJwijV9U699jB+uv+JgOy3TZ47yrFPRjcslYc++Gwno4eK8t9JfziEfaQpU1s0JYXNUBhxaRwZUDusDqWQ=="
       }
     ]
   }
