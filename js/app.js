@@ -122,6 +122,35 @@ function desenhar() {
             if (d.length === 1) seguinte.select();
             return;
           }
+          if (e.maximo) {
+            // Números até e.maximo: avança sozinho quando o número já não pode crescer
+            // (ex.: com máximo 24, "6" avança logo; "1" espera, "14" avança; "2"+"9" fica 2 | 9)
+            const seguinte = palavras[k + 1];
+            const espaco = /\s/.test(inp.value);
+            const [primeira, ...outras] = inp.value.trim().split(/\s+/);
+            const d = primeira.replace(/\D/g, '');
+            if (!d) { inp.value = ''; return; }
+            let tok;
+            let completo = true;
+            if (d.length >= 2 && (d[0] === '0' || Number(d.slice(0, 2)) <= e.maximo)) tok = d.slice(0, 2);
+            else if (d.length >= 2) tok = d[0];
+            else {
+              tok = d;
+              completo = Number(d) * 10 > e.maximo || espaco;
+            }
+            const resto = [d.slice(tok.length), ...outras].filter(Boolean).join(' ');
+            inp.value = tok;
+            if (!seguinte) return;
+            if (resto) {
+              seguinte.value = resto;
+              seguinte.focus();
+              seguinte.dispatchEvent(new Event('input'));
+            } else if (completo) {
+              seguinte.focus();
+              seguinte.select();
+            }
+            return;
+          }
           if (!/\s/.test(inp.value) || !palavras[k + 1]) return;
           const [primeira, ...resto] = inp.value.split(/\s+/);
           inp.value = primeira;
@@ -131,7 +160,7 @@ function desenhar() {
           seguinte.setSelectionRange(seguinte.value.length, seguinte.value.length);
           seguinte.dispatchEvent(new Event('input'));
         });
-        if (e.digitos) inp.addEventListener('focus', () => inp.select());
+        if (e.digitos || e.maximo) inp.addEventListener('focus', () => inp.select());
         inp.addEventListener('keydown', (ev) => {
           if (ev.key === 'Backspace' && !inp.value && palavras[k - 1]) {
             ev.preventDefault();

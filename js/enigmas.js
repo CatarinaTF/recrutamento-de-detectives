@@ -1,5 +1,5 @@
 // Gerado por tools/gerar.mjs — não editar à mão.
-export const recuperacao = {"salt":"sQXaTwFfmAwMuDKHHLSFRA==","iv":"Gich7ON5CdQNmFjE","ct":"Kt0Wx8pNEz/pFxa2VxwmUqHBWrIDQdqFYit3U6dSDrqvO1C1fpZHK+O+zeIqoTf3LsypzHuemkymrKmMl2nzWEKI1ZHAy4pMqf0bdXaqIrCurxdXNunv/o3qubVfgX+6eoS1NY0QIEvtByp6F4BSzxy5bXdXaSrE4vY0lxUw9AiRfWdaUOyU7LFaKIbhndGD/fc1Y0zhsBX6PN4g0uPKujgk3Rj0Sb1brfeI1MDHQZS+regjQBJRtXvbWOH3SILkWEjwFml+IzOj8N68asXXiIP2skL8R+aSy8MWhPCVcF1RnMlbnn8qwwUieOFXacqnsVOdlI8yawTktbHvQGa5DiI7KNnILjsIfd//gw1BCcehu5E3TrATp2A1erB3SHT7k1ezhsSV294n76WUMhfSIs9xukKUSKdOpTCA9e2Zw4NOmOe1gfDOCBfDBwOKpTu4yRpjhp5CaVd8yaZgZlfAnIWImfbNxjddlsUV+I6EfuiB9J3Sneu0R5FGTpTLKn49U7RlwDUVw9Dyk6/ufsLHnEIUPXZq9Id7iJzPqmaiG5KYzMzcSYNuKSn6AOEebM9gdVnnaLxtdrrPrRPU4Iw/UzJcfDC08vGWAjy4QMc9mBHn5MhjO5m5q1P6KhS5jK/7gjgV/Oc="};
+export const recuperacao = {"salt":"RHuCjBcT/jj7/rRaA4TfAQ==","iv":"Ms1Z3MUsPMmriyfk","ct":"ztDM7fmRrWzATzon6suMmykVGRvl0CQZs8Zu1wNvEHT3eZ39JgHBOSNTF7LfmB+CcylmpcRc9CpgfU08ziIEN1O/Qnl9e2d6B3dC3DZEqexXlNb4uDRYgrF7Y1FDolItyZGvt5fYA0eCUaXSfcayGRuzbtR4dSuxXPIY8fEs9yFGXBq245YZtrk0d80BJe1Av2rCW+Pz8tyNY9We3bFjL/6mEwn67mqTiQnBe2h2I+JYim2ZvaUDN8LEN9Pe+k7TqfV0D76GR6xLvofTGbD0B4xtth2qQwSEYqZ1On2kMGFhf4NJfLWvNg9CyszdxblJzPE7xsgf2yN/Lb/HgBL2SPjmSRpGdhPpTTXQo0KE0QhZ9Cn9Xq7F52iTkZT48oO9zT6wkEJgHA32Iq0kKYHxPMMCD0yBRKd90D1frF/m4G1dIrVw2dtHkvIFPi3e/P0NC19egFq1N9F88RpggYwwKZdD7/PfP/accqaJYL/ZzsZJNEgJbGWrOa3YpKRw1cRvHUlQV70EFN/lGwADVfpWH95Uf6x1/SLnW7BzzymyTxDwCuhHJ6nVDKbVLBuuN+KPQfrDyRoXTAdo+m1j0FbTMGHI9apwxhytzMWYwYxUsViPkeEOdvh4/43u+M8NTFVIV24A63s="};
 export default [
   {
     "titulo": "Carta de despedida",
@@ -11,12 +11,13 @@ export default [
     "palavras": 4,
     "numeros": false,
     "digitos": false,
+    "maximo": 0,
     "pista": "Se tudo se alinhar, só consegues ver o que o verdadeiro detetive deve fazer.",
     "variantes": [
       {
-        "salt": "D+QuP6R79jZy3cK7qJP2qA==",
-        "iv": "Z8dL+83gRoMSkXYz",
-        "ct": "W5ZQbuvu7BbP5Ig4Hm51iZsKQlvhSWR5XYLTywkDSjRvK69pd+kknb1kBTR0PQYBeQMEHNhj0CR4hSoFvRzsUOdJTAy5BTr+ph4X44oXfvz7xfM="
+        "salt": "M6dix+hAI0qa/7p3tkrL5A==",
+        "iv": "2EmlyisfYV37DMaU",
+        "ct": "PC5jJItZvIEAZc3fpkeQbKkwdfhEkuLjTIVuUhEsmBOFoVKRXB9jSoc0i/JK5Zyv2JNEiWbW57ROpcZsQYPiKMeQpW4sZu4YTvN84k4L1COsNuM="
       }
     ]
   },
@@ -28,17 +29,18 @@ export default [
     "palavras": 0,
     "numeros": false,
     "digitos": false,
+    "maximo": 0,
     "pista": "As letras transformam-se em números e os números transformam-se em letras.",
     "variantes": [
       {
-        "salt": "awakBov3KhGn771f25/qlQ==",
-        "iv": "M9OA/3YRf/zNT8+7",
-        "ct": "cXLkhgBKV7fsVDHYrKJH35dF+CRBajBmXApb5ga20MlmqMy01pWsvgFPFCU/X/9KT+F0bcygeA117LMF/I2MESfGVI/o27kzekKnd+g8+DGjKBk="
+        "salt": "KDubkjvbF+sD/xW2clMvQg==",
+        "iv": "dFO7prS6a07uNPGL",
+        "ct": "Ibp6KDKfQrvFQ7DVNnma1Z0xatXsudbSDbpGvm4PcmFcN2XmM8foZZx386ED8Bnnu6ln4da7HBelsCtptwD9QydWYzKTqj2kuXLl+87YmIdYaP4="
       },
       {
-        "salt": "fZjFPy81KRWgD7UjZsaGxg==",
-        "iv": "Cpp0wa4kj7tZm+5x",
-        "ct": "9pwOBSpNjvOmsAzxdHZ1l3NmiUkfUiyMEGx5IGoH+kCr4tIoVcwGiYggFbkU2ZJTiorDV//oW/mSXJFNG/zxHq4ArmF8U219urtRofjK9o2fOh4="
+        "salt": "h2sIGdM894BgU0qTWTHLWA==",
+        "iv": "ibowMmEvzptOkm1l",
+        "ct": "D0oeldHnanECB+zLtu6DBySecvf9PC5JNUUIVJVSFbBVpqqqByiu3wToJIm7UwRislv2egXVW1m67Ls71R1QweUn5rp00v0ZEkqgDsqHNmh7AXw="
       }
     ]
   },
@@ -50,12 +52,13 @@ export default [
     "palavras": 9,
     "numeros": true,
     "digitos": false,
+    "maximo": 24,
     "pista": "A resposta está nas estrelas de maior brilho.",
     "variantes": [
       {
-        "salt": "NTWUQH1GZ1ydO3fLgCpy9A==",
-        "iv": "cbcAiCnTQbEEwCv9",
-        "ct": "i7grG9ZtbKpBxMh0ssoTR9cM+Qg533X5Tt3Qik8J4O8SCLcj7DXn4ZJ+V1Iqt0nSeKa4EXzMvBfigLrkuExQm5EwD/HNdy8+LCj9mKezjV/h/lU="
+        "salt": "SpE+vP/uSdeIgCaHpvM1Rw==",
+        "iv": "UkWn41MOvMMmVsVU",
+        "ct": "UeVE26fIR/i0l/C6WVq7HSaPwXleP0fbUYRjHY6+MMyJCWtqhreA1UY2Gv/y/WFOqYiMXTDBe1YDHhlfLM0rNtMJ9c80m0KFeP0Ra7JYGbEOfMc="
       }
     ]
   },
@@ -68,12 +71,13 @@ export default [
     "palavras": 8,
     "numeros": true,
     "digitos": true,
+    "maximo": 0,
     "pista": "Para veres melhor, tens de olhar através do vermelho.",
     "variantes": [
       {
-        "salt": "Kd4bdgBz2kKllJzMg2++Cg==",
-        "iv": "7Z6yJkbWJMtCKGFu",
-        "ct": "KJuoS0mlopk9Mcn8QYq4WsKtJmEUrKJVQ8rdaTfdzaEs7siF3u0sq0SB0uKM264UyESNJkFPddpWRE1KNq2iFB6J5G6Uxf2NlTch8lRfHkJNCIu6kleGcofxh0FWCyAcRnObdnTmYhZlqiC4BYZOX6KO2+VmFuwmU3jh9YB3oVOG7/Y2HjBkPEE/UEwNK2w2fGtbx0seZBDL147+ik8BRLiIxvP/aTu7xAKcp0nLQhyH6iBnB6a10OEkUG6LkN+uLsDCXdGTNp60q4piz6ZBF5k4Dh8vJq6I6N2i4jMcnLSFIOxFhCgOL7Jf7FT20K3fXGmKS9oNWotSO/oWoTz3OWJK6Hcuydj8qZWqVIIUGsnfs0fHx59H"
+        "salt": "HSU9f/6NLhZDAyZHDfkrXA==",
+        "iv": "6H0mlPxhqLTW7Vii",
+        "ct": "kGlkp1vdyWxw9Zv1boV5Ud7K13jV1rkls4W+lfMEsvrQDJ8OmYbq7thw9EaG91C6G/DTOb6pgfbEmRBZ33K10GckDjl/xOD8McCRJe3gUH1CBBcKD6oWj8a4rIY1Mckfl673s4r36m2u+KdpIImAkIehUU/NGBVLm8AVfszUM4uh3KMREhRQfNKG1bhgFSm0DiVaxJPt0W0cnArrYkAR9ufvY0lBYwP4HCrYpdTKVQMF7UdtaZ76pktO4q5DsHkA4pYNbB596js40jf2x6voX0LCXyXQFiF57AJYKFVEUXrMdy5fyWy8R3r3TXozOTAIDN25m0B4LBwkc0wQoiecu9eUbAndJFA9sEkNyeVZ/NAfVE3S+/bm"
       }
     ]
   }

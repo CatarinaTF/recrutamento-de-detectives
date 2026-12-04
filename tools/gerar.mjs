@@ -18,7 +18,7 @@ for (const [i, e] of enigmas.entries()) {
   const variantes = [];
   for (const r of e.respostas) variantes.push(await cifrar(r, conteudo));
   const texto = Array.isArray(e.texto) ? e.texto : e.texto ? [e.texto] : [];
-  saida.push({ titulo: e.titulo ?? `Enigma ${i + 1}`, texto, palavras: e.palavras ?? 0, numeros: !!e.numeros, digitos: !!e.digitos, pista: e.pista ?? '', variantes });
+  saida.push({ titulo: e.titulo ?? `Enigma ${i + 1}`, texto, palavras: e.palavras ?? 0, numeros: !!e.numeros, digitos: !!e.digitos, maximo: e.maximo ?? 0, pista: e.pista ?? '', variantes });
 }
 
 // Recuperação: todo o progresso, cifrado com o código do cartão (os algarismos juntos)
