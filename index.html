@@ -10,7 +10,21 @@
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Gelasio:wght@500;700&family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bloqueado">
+  <div class="portao" id="portao">
+    <form class="folha portao-folha" id="form-portao" autocomplete="off">
+      <img src="assets/logo.svg" alt="Associação de Detectives" class="portao-logo">
+      <span class="carimbo">Acesso restrito</span>
+      <h2>Arquivo do Departamento de Investigações Especiais</h2>
+      <p>Para entrar, escreve o código de acesso.</p>
+      <div class="linha">
+        <input id="codigo-portao" required spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código de acesso">
+        <button type="submit">Entrar</button>
+      </div>
+      <p class="mensagem" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
   <header class="cabecalho">
     <img src="assets/logo.svg" alt="Associação de Detectives — Cuidar e Respeitar, desde 1882" class="logo">
     <p class="sobretitulo">Departamento de Investigações Especiais</p>

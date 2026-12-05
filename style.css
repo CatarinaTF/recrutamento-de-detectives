@@ -32,6 +32,32 @@ main { max-width: 780px; margin: 0 auto; padding: 0 1.25rem 3rem; }
 
 h1, h2, h3 { font-family: var(--fonte-titulo); letter-spacing: .06em; font-weight: 700; }
 
+/* ---------- Código de acesso ---------- */
+body.bloqueado > :not(.portao):not(script) { display: none !important; }
+.portao {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+}
+.portao-folha { max-width: 520px; width: 100%; text-align: center; margin: 0; }
+.portao-logo { width: 120px; display: block; margin: 0 auto 1rem; }
+.portao-folha h2 { color: var(--azul); font-size: 1.4rem; margin: 1rem 0 .5rem; }
+.portao-folha p { margin: 0 0 1rem; }
+.portao-folha .linha { display: flex; gap: .6rem; flex-wrap: wrap; }
+.portao-folha input {
+  flex: 1 1 220px;
+  font-family: var(--fonte-maquina);
+  font-size: 1.2rem;
+  padding: .6rem .8rem;
+  border: none;
+  border-bottom: 2px solid var(--azul);
+  background: #fbf4e8;
+  text-align: center;
+}
+.portao-folha input:focus { outline: 3px solid var(--dourado); outline-offset: 2px; }
+.portao-folha .mensagem { margin: .75rem 0 0; }
+
 /* ---------- Cabeçalho ---------- */
 .cabecalho {
   position: relative;
@@ -351,7 +377,7 @@ h1::after {
   color: var(--preto);
 }
 .resposta input:focus, .resposta textarea:focus { outline: 3px solid var(--dourado); outline-offset: 2px; }
-.resposta button, .recuperar button {
+.resposta button, .recuperar button, .portao button {
   font-family: var(--fonte-titulo);
   font-size: 1rem;
   font-weight: 700;
@@ -364,7 +390,7 @@ h1::after {
   color: var(--creme);
   cursor: pointer;
 }
-.resposta button:hover, .recuperar button:hover { background: var(--bordeaux); }
+.resposta button:hover, .recuperar button:hover, .portao button:hover { background: var(--bordeaux); }
 .resposta button:disabled { opacity: .6; cursor: wait; }
 .recuperar .mensagem { margin-bottom: 0; }
 .mensagem { min-height: 1.6em; margin: .75rem 0 0; font-style: italic; color: var(--azul); }

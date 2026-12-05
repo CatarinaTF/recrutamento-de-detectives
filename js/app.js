@@ -1,5 +1,42 @@
 import enigmas, { recuperacao } from './enigmas.js';
-import { decifrar } from './cifra.js';
+import { decifrar, normalizar } from './cifra.js';
+
+// ---------- Código de acesso à página ----------
+// Só trava quem abre o link; não é cifra (os textos continuam no código-fonte).
+const ACESSO_HASH = '82ea302346638e5bece608476cf8a3251b61940e8c2bc6c320e915a0656967c3';
+const CHAVE_ACESSO = 'recrutamento-detectives-acesso';
+
+async function hashAcesso(texto) {
+  const dados = new TextEncoder().encode('recrutamento:' + normalizar(texto).replace(/ /g, ''));
+  const h = await crypto.subtle.digest('SHA-256', dados);
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+function abrirPortao() {
+  document.body.classList.remove('bloqueado');
+  document.getElementById('portao').remove();
+}
+
+if (localStorage.getItem(CHAVE_ACESSO) === ACESSO_HASH) abrirPortao();
+else {
+  const form = document.getElementById('form-portao');
+  form.querySelector('input').focus();
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const $msg = form.querySelector('.mensagem');
+    if (await hashAcesso(form.querySelector('input').value) === ACESSO_HASH) {
+      localStorage.setItem(CHAVE_ACESSO, ACESSO_HASH);
+      abrirPortao();
+      window.scrollTo(0, 0);
+    } else {
+      $msg.className = 'mensagem errada';
+      $msg.textContent = 'Código errado. O acesso a este arquivo é reservado.';
+      form.classList.remove('abanar');
+      void form.offsetWidth;
+      form.classList.add('abanar');
+    }
+  });
+}
 
 const CHAVE = 'recrutamento-detectives-progresso';
 // Contagem decrescente do ecrã final: meia-noite de 25 de dezembro (hora local)
